@@ -4,7 +4,7 @@
 
 **Authors:** DG-Industry & Muse-Zarcy
 
-This repository is the cumulative release of the odd covering system project (Erdős–Selfridge conjecture, Erdős problem #7: no covering system with distinct odd moduli > 1 exists). It supersedes the phase-2 release and carries its full contents, plus phase 3. Earlier releases: phase 1 ([odd-covering-bound-5m](https://github.com/DongGe0917/odd-covering-bound-5m)) excluded every candidate lcm ≤ 5,000,000 and kernel-certified the case N = 945 in Lean; phase 2 raised the seamless bound to 6,891,884 and proved that the remaining breakpoint N = 6,891,885 is a limit of the certificate framework then in use. Phase 3 (this release) breaks that breakpoint with a new method and completes the Lean certification of all candidates ≤ 10,000.
+This repository is the cumulative release of the odd covering system project (Erdős–Selfridge conjecture, Erdős problem #7: no covering system with distinct odd moduli > 1 exists). **It is the merged cumulative edition: the contents of the original phase-1 repository (`odd-covering-bound-5m`) have been merged into this repository, which is now self-contained and carries the complete materials of all three phases** — including the phase-1 `lean945` project, the `verify5m/` independent re-verification, the phase-1 certificate records and progress reports, and the first practice batch. Phase 1 excluded every candidate lcm ≤ 5,000,000 and kernel-certified the case N = 945 in Lean; phase 2 raised the seamless bound to 6,891,884 and proved that the remaining breakpoint N = 6,891,885 is a limit of the certificate framework then in use. Phase 3 breaks that breakpoint with a new method and completes the Lean certification of all candidates ≤ 10,000.
 
 ## Main result — and exactly what it is (and is not)
 
@@ -41,12 +41,24 @@ The certificate (`covering-system/results/sat_N6891885_certvariant.json`, produc
 
 Separate from the certificate-level 10⁷ bound above, the small cases are now fully formalised:
 
-- **N = 945** (phase 1): `lean945` project, in the [phase-1 repository](https://github.com/DongGe0917/odd-covering-bound-5m). Main theorem `Cover945.no_odd_covering_lcm_dvd_945`.
+- **N = 945** (phase 1): `covering-system/lean945/` in this repository. Main theorem `Cover945.no_odd_covering_lcm_dvd_945`, together with the general capacity-exclusion lemma (`capacity_exclusion`) of which the 945 case is an instantiation. This is an *independent re-proof*, not a first proof: Mian–Siddique (arXiv:2607.25628) already kernel-certified the exclusion of all candidates below 10⁴, including 945; its value here is the reusable general lemma and the independent implementation.
 - **The other 22 candidates** (phase 3): `covering-system/lean-batch/` in this repository. The counting/capacity modules are verbatim ports of the 945 development (namespace `CoverBatch`); the general lemma `capacity_exclusion` is reused unchanged, and each candidate N gets one file `LeanBatch/Cert<N>.lean` with main theorem `CoverBatch.no_odd_covering_lcm_dvd_<N>` of the same shape. Certificate data (pool, forcing set T, margin) were re-derived and checked in exact rational arithmetic by `gen_certs.py` before generation (e.g. N = 1575: T = {3,5,7}, margin 136/1575; smallest margin: N = 3465, 5/231).
 
 Acceptance evidence: after deleting `.lake/build`, a clean serial rebuild of all modules succeeds (9 min 58 s, `build-clean.log`); the independent check file `AxiomsCheck.lean` reports (`axioms.txt`) that **all 22 main theorems depend on exactly [propext, Classical.choice, Quot.sound]** — no `sorry`, no `admit`, no `native_decide` anywhere in the project. (Build note: build the modules serially; parallel `decide`-heavy builds can exhaust memory on small machines.)
 
 Scope reminder: the Lean certification reaches lcm ≤ 10,000 only. Everything above 10,000 in this repository is exact-rational certificate level, not kernel-checked.
+
+## Practice formalisations, batch 1 (lefttosolve)
+
+`lefttosolve/` (merged in from the phase-1 repository) collects five groups of Lean proofs of **known results**, produced as exercises against problems listed on [lefttosolve.com](https://lefttosolve.com) (statements read from the public pages only; nothing was submitted there by this project):
+
+1. The exact numerator of the Bernoulli number $B_{32}$ and $37 \mid (\mathrm{bernoulli}'\,32).\mathrm{num}$ — the key computation step behind "37 is irregular".
+2. The finite instances of the right-hand side of Kummer's criterion for every regular prime $p < 37$ ($p \in \{5,7,11,13,17,19,23,29,31\}$).
+3. Erdős problem 366, known witness $n = 8$ (a 3-full / 2-full adjacent pair statement).
+4. Erdős problem 366, variant `three_two`: Golomb's witness $12167 = 23^3$.
+5. A bounded negation variant of Erdős 366 `weaker`: no adjacent 3-full pair with first element in $1..200$ (proved by `native_decide`; uses `Lean.ofReduceBool`, as recorded in the sources).
+
+An unfinished attempt at `¬IsRegularPrime 37` itself is included for the record (`lefttosolve/proj/LeftToSolve/RegularPrimes37Attempt.lean`); it contains `sorry` and is **not** a proof — Kummer's criterion is not in Mathlib. Full audit trail: `lefttosolve/选题单.md` and `lefttosolve/进展-L.md` (Chinese).
 
 ## Practice formalisations, batch 2 (lefttosolve)
 
@@ -56,22 +68,47 @@ Scope reminder: the Lean certification reaches lcm ≤ 10,000 only. Everything a
 - **Attempt archived, not a proof:** `Erdos672.erdos_672.variants.oblath` (Obláth) — definitions ported and elaborated, proof route mapped (the remaining case reduces to x⁴+z⁴=2y⁴ and Fermat-style descent), but `Batch2/Erdos672Attempt.lean` contains `sorry` and is explicitly **not** counted as a result.
 - Three further targets were analysed and not started, with reasons recorded; see `lefttosolve-batch2/进展-L2.md` for the full audit trail.
 
+## How to reproduce
+
+Requirements: Python 3 with `fractions` (standard library); `z3-solver` only for the optional SAT cross-checks. Lean projects need Lean 4.36.0 + Mathlib (`lake exe cache get`, then `lake build`).
+
+```bash
+cd covering-system
+python3 search.py            # density sieve / candidate enumeration + verifier self-test
+python3 crt_capacity.py      # level-1 certificates (reproduces the ≤10^4 exclusion)
+python3 crt2_capacity.py     # level-2 certificates
+python3 crt3_capacity.py     # level-3 certificates
+python3 crt2_push.py         # push to 5·10^6 (writes results/*.jsonl)
+python3 push10m.py           # phase-2 push to 10^7 (breakpoint left open there)
+python3 sat6891885_certvariant.py   # phase-3 breakpoint certificate
+cd verify5m && python3 vfy_certs.py   # independent re-check of the ≤5·10^6 certificates
+cd ../verify10m && python3 vfy_certs10m.py  # independent re-check of the phase-2 range
+cd ../verify-sat && python3 vfy_cert6891885.py  # independent re-check of the breakpoint certificate
+```
+
+Recorded outputs live in `covering-system/results/` (one JSON object per candidate: certificate family, margin as an exact fraction, verdict).
+
 ## Repository layout
 
 | Path | Contents |
 |---|---|
 | `covering-system/crt*_capacity.py`, `crt2_push.py`, `push10m.py`, `crt3_pass10m.py` | certificate engines (levels 1–3) and batch drivers (phases 1–2) |
+| `covering-system/search.py`, `crt_batch.py`, `crt_notes.md`, `命题与约束.md` | phase-1 density sieve / candidate enumeration, batch certificate runs, method notes and the formal problem statement with constraints C1–C8 (Chinese) |
+| `covering-system/sat_search.py`, `cnf_search.py`, `sat_queue.py` | phase-1 SAT cross-check line (z3 pseudo-Boolean and CNF encodings; corroboration only, no conclusion rests on it) |
 | `covering-system/crt3_flex.py`, `crt3x_exact.py`, `crt3x_sweep.py` | forcing-family subset sweep; exact worst-case computation behind the framework-limit result |
 | `covering-system/sat6891885_certvariant.py` | phase-3 breakpoint certificate: translation-symmetry case split + weighted counting |
 | `covering-system/sat6891885.py`, `sat6891885_encoding.md`, `workline1.md` | E-INT SAT encoding, design notes, phase-3 work log (SAT line sealed undecided) |
 | `covering-system/results/` | per-candidate certificate records (jsonl/json), breakpoint certificate, SAT control results and run status, logs |
-| `covering-system/verify10m/` | independent re-verification code and summaries for the phase-2 range (phase-1's `verify5m/` lives in the phase-1 repository) |
+| `covering-system/verify5m/` | phase-1 independent re-verification code and report (`验证报告.md`) for the ≤ 5·10⁶ range |
+| `covering-system/verify10m/` | independent re-verification code and summaries for the phase-2 range |
 | `covering-system/verify-sat/` | independent re-verification of the breakpoint certificate |
+| `covering-system/lean945/` | phase-1 Lean project kernel-certifying N = 945 (`axioms.txt`; report `进展-03A.md` inside) |
 | `covering-system/lean-batch/` | Lean project certifying the 22 candidates ≠ 945 up to 10,000 (`axioms.txt`, `batch_status.md`, `gen_certs.py`) |
-| `covering-system/进展-04.md`, `进展-05.md` | full phase-2 and phase-3 progress reports (Chinese) |
+| `covering-system/进展-01.md`, `进展-02.md`, `进展-03B.md`, `进展-04.md`, `进展-05.md` | full progress reports for phases 1–3 (Chinese; the phase-3A Lean report is `lean945/进展-03A.md`) |
+| `lefttosolve/` | practice batch 1 Lean project (`proj/`, sources only), `选题单.md` selection audit and `进展-L.md` full report (Chinese) |
 | `lefttosolve-batch2/` | practice batch 2 Lean project (sources only), `进展-L2.md` full report (Chinese) |
 
-Phase-1-only materials (the original sieve/SAT scripts, `lean945/`, `verify5m/` sources, and progress reports 01–03B) live in the [phase-1 repository](https://github.com/DongGe0917/odd-covering-bound-5m); the phase-2 drivers in this repository import the level-1/2/3 engines included here, so the 10⁷ computation is reproducible from this repository plus those reports.
+This repository is self-contained: the phase-1 materials (the original sieve/SAT scripts, `lean945/`, `verify5m/` sources, the ≤ 5·10⁶ certificate records, and progress reports 01–03B) have been merged in, and the phase-2/3 drivers import the level-1/2/3 engines included here, so the full 10⁷ computation and every verification step can be reproduced from this repository alone.
 
 ## License
 
@@ -83,7 +120,7 @@ MIT (see `LICENSE`). Practice-line statements originate from google-deepmind/for
 
 **作者：** DG-Industry 与 Muse-Zarcy
 
-本仓库是奇数覆盖系项目（Erdős–Selfridge 猜想，Erdős 问题 #7：不存在模互异、奇、且 >1 的覆盖系）的累计发布，取代第二期发布并包含其全部内容，再加第三期。历史发布：第一期（[odd-covering-bound-5m](https://github.com/DongGe0917/odd-covering-bound-5m)）排除了全部 lcm 候选 ≤ 5,000,000 并在 Lean 中内核认证了 N = 945 一例；第二期把无缝下界推到 6,891,884，并证明剩余断点 N = 6,891,885 是当时证书框架的上限。本期（三期）用新方法攻克断点，并补齐 ≤10000 全部候选的 Lean 认证。
+本仓库是奇数覆盖系项目（Erdős–Selfridge 猜想，Erdős 问题 #7：不存在模互异、奇、且 >1 的覆盖系）的累计发布。**本仓为累计合并版：原第一期仓库（odd-covering-bound-5m）的内容已全部并入本仓，本仓自包含、含三期全部材料**——包括一期的 `lean945` 项目、`verify5m/` 独立复核、500 万阶段的证书记录与进展报告、练手线第一批。第一期排除了全部 lcm 候选 ≤ 5,000,000 并在 Lean 中内核认证了 N = 945 一例；第二期把无缝下界推到 6,891,884，并证明剩余断点 N = 6,891,885 是当时证书框架的上限；第三期用新方法攻克断点，并补齐 ≤10000 全部候选的 Lean 认证。
 
 ## 主结果——及其确切定位
 
@@ -120,12 +157,24 @@ $$\operatorname{lcm} > 10{,}000{,}000.$$
 
 与上面的证书级 10⁷ 下界分开：小情形现已全部形式化：
 
-- **N = 945**（一期）：`lean945` 项目，在[第一期仓库](https://github.com/DongGe0917/odd-covering-bound-5m)中。主定理 `Cover945.no_odd_covering_lcm_dvd_945`。
+- **N = 945**（一期）：本仓库 `covering-system/lean945/`。主定理 `Cover945.no_odd_covering_lcm_dvd_945`，并附一般容量排除引理 `capacity_exclusion`（945 为其一代入）。归属说明：这是**独立复证**而非首创——Mian–Siddique（arXiv:2607.25628）已对 10⁴ 以下全部候选（含 945）给出内核认证；本工作的价值在可复用的一般引理与独立实现。
 - **其余 22 个候选**（三期）：本仓库 `covering-system/lean-batch/`。计数/容量模块为 945 开发的逐字移植（命名空间 `CoverBatch`），一般引理 `capacity_exclusion` 原样复用；每个候选 N 一个文件 `LeanBatch/Cert<N>.lean`，主定理 `CoverBatch.no_odd_covering_lcm_dvd_<N>`，陈述与 945 版同构。证书数据（池、强迫集 T、margin）在生成前由 `gen_certs.py` 以精确有理数逐 N 复核（如 N = 1575：T = {3,5,7}、margin 136/1575；最小 margin 为 N = 3465 的 5/231）。
 
 验收证据：删 `.lake/build` 后逐模块串行从零构建全通（9 分 58 秒，`build-clean.log`）；独立核查文件 `AxiomsCheck.lean` 的输出（`axioms.txt`）显示 **22 条主定理全部恰依赖 [propext, Classical.choice, Quot.sound]**；全项目无 sorry/admit/native_decide。（构建提示：请逐模块串行构建；`decide` 密集型模块并行构建在小内存机器上可能被 OOM 杀。）
 
 范围提醒：Lean 认证只到 lcm ≤ 10,000；本仓库 10000 以上的全部内容均为精确有理数证书级，非内核认证。
+
+## 练手线第一批（lefttosolve）
+
+`lefttosolve/`（自一期仓库并入）收录 5 组**已知结果**的 Lean 证明，题目取自 [lefttosolve.com](https://lefttosolve.com) 的公开页面（仅读取陈述；本项目未向该站提交过任何内容）：
+
+1. Bernoulli 数 $B_{32}$ 分子的精确值及 $37 \mid (\mathrm{bernoulli}'\,32).\mathrm{num}$——「37 是最小不正则素数」的关键计算步；
+2. Kummer 判则右边对全部正则素数 $p<37$（$p\in\{5,7,11,13,17,19,23,29,31\}$）的有限核验实例；
+3. Erdős 366 题已知见证 $n=8$；
+4. Erdős 366 变体 `three_two`：Golomb 见证 $12167=23^3$；
+5. Erdős 366 变体 `weaker` 的有界否定版：首元在 $1..200$ 内无相邻 3-full 对（以 `native_decide` 证明，引入 `Lean.ofReduceBool`，源码中已注明）。
+
+另附 `¬IsRegularPrime 37` 本体的未完成尝试（`lefttosolve/proj/LeftToSolve/RegularPrimes37Attempt.lean`，含 `sorry`，**不是**证明——Kummer 判则不在 Mathlib 中），仅作记录。完整审计见 `lefttosolve/选题单.md` 与 `lefttosolve/进展-L.md`。
 
 ## 练手线第二批（lefttosolve）
 
@@ -135,9 +184,13 @@ $$\operatorname{lcm} > 10{,}000{,}000.$$
 - **留档尝试，非证明：** `Erdos672.erdos_672.variants.oblath`（Obláth）——定义已按上游移植并 elaborate、路线已摸清（剩余情形归约到 x⁴+z⁴=2y⁴ 与 Fermat 式无穷递降），但文件 `Batch2/Erdos672Attempt.lean` 含 `sorry`，明确不计入成果。
 - 另 3 个目标经分析未立项，理由留档；完整审计记录见 `lefttosolve-batch2/进展-L2.md`。
 
+## 如何复算
+
+环境：Python 3（`fractions` 为标准库）；SAT 互校验线另需 `z3-solver`。Lean 项目需 Lean 4.36.0 + Mathlib（先 `lake exe cache get` 再 `lake build`）。命令清单见上文 “How to reproduce”；已记录的输出在 `covering-system/results/`（每个候选一条 JSON：证书族、精确分数 margin、结论）。
+
 ## 目录说明
 
-见上文表格。一期独有材料（原始筛法/SAT 脚本、`lean945/`、`verify5m/` 源码、进展-01 至 03B）在[第一期仓库](https://github.com/DongGe0917/odd-covering-bound-5m)；本仓库的二期驱动脚本所依赖的一至三级证书引擎已包含在内，故 10⁷ 的计算可由本仓库结合上述报告复现。
+见上文表格。本仓自包含：一期材料（原始筛法/SAT 脚本、`lean945/`、`verify5m/` 源码、≤5·10⁶ 的证书记录、进展-01 至 03B、练手线第一批 `lefttosolve/`）已全部并入，二、三期驱动所依赖的一至三级证书引擎亦在本仓内，故 10⁷ 的全部计算与每一步复核都可仅凭本仓库复现。
 
 ## 许可证
 
