@@ -1,0 +1,33 @@
+[B] numpy sieve <=20000000: 41497 candidates (52.1s)
+[B] <=1e7: 20661 (phase-4 total was 20661); new interval: 20836
+[A1] 3000 random odd n in (1e7,2e7]: sigma mismatches = 0
+[A2] factorisation (1e7,1.02e7]: 414 candidates vs sieve 414, identical = True (1.2s)
+[union] executor new files cover 20836 distinct N; mine 20836; only-mine 0; only-theirs 0
+{
+ "lo": 10000000,
+ "limit": 20000000,
+ "my_candidate_count_le_limit": 41497,
+ "my_candidate_count_le_10m": 20661,
+ "my_new_interval_count": 20836,
+ "executor_new_union_count": 20836,
+ "executor_per_file_distinct": {
+  "crt2_batch_10000001_20000000.jsonl": 20836,
+  "crt3_batch_pass20m.jsonl": 10,
+  "certvariant_N11486475.json": 1,
+  "certvariant_N12837825.json": 1,
+  "certvariant_N14189175.json": 1,
+  "certvariant_N15540525.json": 1,
+  "certvariant_N16081065.json": 1,
+  "certvariant_N16787925.json": 1,
+  "certvariant_N17972955.json": 1,
+  "certvariant_N19594575.json": 1,
+  "certvariant_plus_N11486475.json": 1,
+  "certvariant_plus_N12837825.json": 1
+ },
+ "sieve_sample_sigma_mismatches": 0,
+ "subrange_factorisation_count": 414,
+ "subrange_agrees": true,
+ "only_mine": [],
+ "only_theirs": [],
+ "sets_equal": true
+}

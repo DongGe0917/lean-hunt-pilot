@@ -1,0 +1,16 @@
+N=11486475: stage1 open 15 ([[3, 5, 7], [3, 5, 11], [3, 5, 7, 11], [3, 5, 13], [3, 5, 7, 13], [3, 5, 11, 13], [3, 5, 7, 11, 13], [3, 5, 17], [3, 5, 7, 17], [3, 5, 11, 17], [3, 5, 7, 11, 17], [3, 5, 13, 17], [3, 5, 7, 13, 17], [3, 5, 11, 13, 17], [3, 5, 7, 11, 13, 17]]); refine nodes 360; LP leaves 150, all closed = False; VERDICT PARTIAL: some branches open (1.99 s)
+  worst LP leaf sum = 607637/583680 (~1.041045), margin = -23957/583680
+N=12837825: stage1 open 12 ([[3, 5, 7], [3, 5, 7, 11], [3, 5, 7, 13], [3, 5, 11, 13], [3, 5, 7, 11, 13], [3, 5, 7, 19], [3, 5, 11, 19], [3, 5, 7, 11, 19], [3, 5, 13, 19], [3, 5, 7, 13, 19], [3, 5, 11, 13, 19], [3, 5, 7, 11, 13, 19]]); refine nodes 288; LP leaves 90, all closed = False; VERDICT PARTIAL: some branches open (1.18 s)
+  worst LP leaf sum = 672511/656640 (~1.024170), margin = -15871/656640
+N=14189175: stage1 open 3 ([[3, 5, 7, 11], [3, 5, 7, 13], [3, 5, 7, 11, 13]]); refine nodes 408; LP leaves 152, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (5.54 s)
+  worst LP leaf sum = 498059/498560 (~0.998995), margin = 501/498560
+N=15540525: stage1 open 8 ([[3, 5, 7], [3, 5, 7, 11], [3, 5, 7, 13], [3, 5, 7, 11, 13], [3, 5, 7, 23], [3, 5, 7, 11, 23], [3, 5, 7, 13, 23], [3, 5, 7, 11, 13, 23]]); refine nodes 192; LP leaves 32, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (0.56 s)
+  worst LP leaf sum = 802259/802560 (~0.999625), margin = 301/802560
+N=16081065: stage1 open 5 ([[3, 5, 7, 11], [3, 5, 7, 11, 13], [3, 5, 7, 11, 17], [3, 5, 7, 13, 17], [3, 5, 7, 11, 13, 17]]); refine nodes 120; LP leaves 20, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (0.39 s)
+  worst LP leaf sum = 2470181/2519040 (~0.980604), margin = 48859/2519040
+N=16787925: stage1 open 5 ([[3, 5, 7, 11], [3, 5, 7, 11, 17], [3, 5, 7, 11, 19], [3, 5, 7, 17, 19], [3, 5, 7, 11, 17, 19]]); refine nodes 120; LP leaves 20, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (0.72 s)
+  worst LP leaf sum = 853963/875520 (~0.975378), margin = 21557/875520
+N=17972955: stage1 open 2 ([[3, 5, 7, 11, 13], [3, 5, 7, 11, 13, 19]]); refine nodes 48; LP leaves 8, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (0.32 s)
+  worst LP leaf sum = 910981/944640 (~0.964368), margin = 33659/944640
+N=19594575: stage1 open 5 ([[3, 5, 7, 11], [3, 5, 7, 11, 13], [3, 5, 7, 11, 29], [3, 5, 7, 13, 29], [3, 5, 7, 11, 13, 29]]); refine nodes 120; LP leaves 20, all closed = True; VERDICT EXCLUDED_BY_CASE_SPLIT_CERTIFICATE (0.39 s)
+  worst LP leaf sum = 996881/1021440 (~0.975956), margin = 24559/1021440

@@ -1,0 +1,106 @@
+sieve to 20000000: 41497 odd abundant candidates (15.8 s)
+gate1 <=100000: sieve 210 vs recorded 210, identical = True
+gate2 <=10000000: sieve 20661 vs recorded union 20661, identical = True
+new candidates in (10000000, 20000000]: 20836
+  ... 250/20836 processed, 250 excluded, 0 pass, 16 s elapsed
+  PASS at N=10135125: best margin -136757/1944000 (~-0.070348), T=(3, 5, 7, 11, 13), completed=True
+  ... 500/20836 processed, 499 excluded, 1 pass, 18 s elapsed
+  ... 750/20836 processed, 749 excluded, 1 pass, 18 s elapsed
+  ... 1000/20836 processed, 999 excluded, 1 pass, 18 s elapsed
+  ... 1250/20836 processed, 1249 excluded, 1 pass, 18 s elapsed
+  ... 1500/20836 processed, 1499 excluded, 1 pass, 18 s elapsed
+  ... 1750/20836 processed, 1749 excluded, 1 pass, 18 s elapsed
+  ... 2000/20836 processed, 1999 excluded, 1 pass, 19 s elapsed
+  ... 2250/20836 processed, 2249 excluded, 1 pass, 19 s elapsed
+  ... 2500/20836 processed, 2499 excluded, 1 pass, 19 s elapsed
+  ... 2750/20836 processed, 2749 excluded, 1 pass, 19 s elapsed
+  ... 3000/20836 processed, 2999 excluded, 1 pass, 19 s elapsed
+  PASS at N=11486475: best margin -300091/2073600 (~-0.144720), T=(3, 5, 7, 11, 13, 17), completed=True
+  ... 3250/20836 processed, 3248 excluded, 2 pass, 23 s elapsed
+  ... 3500/20836 processed, 3498 excluded, 2 pass, 24 s elapsed
+  ... 3750/20836 processed, 3748 excluded, 2 pass, 24 s elapsed
+  ... 4000/20836 processed, 3998 excluded, 2 pass, 24 s elapsed
+  ... 4250/20836 processed, 4248 excluded, 2 pass, 24 s elapsed
+  ... 4500/20836 processed, 4498 excluded, 2 pass, 24 s elapsed
+  ... 4750/20836 processed, 4748 excluded, 2 pass, 24 s elapsed
+  ... 5000/20836 processed, 4998 excluded, 2 pass, 25 s elapsed
+  ... 5250/20836 processed, 5248 excluded, 2 pass, 25 s elapsed
+  ... 5500/20836 processed, 5498 excluded, 2 pass, 25 s elapsed
+  ... 5750/20836 processed, 5748 excluded, 2 pass, 25 s elapsed
+  PASS at N=12837825: best margin -303377/2332800 (~-0.130048), T=(3, 5, 7, 11, 13, 19), completed=True
+  ... 6000/20836 processed, 5997 excluded, 3 pass, 29 s elapsed
+  ... 6250/20836 processed, 6247 excluded, 3 pass, 29 s elapsed
+  ... 6500/20836 processed, 6497 excluded, 3 pass, 30 s elapsed
+  ... 6750/20836 processed, 6747 excluded, 3 pass, 30 s elapsed
+  PASS at N=13253625: best margin -78313/2592000 (~-0.030213), T=(3, 5, 7, 11, 17), completed=True
+  ... 7000/20836 processed, 6996 excluded, 4 pass, 31 s elapsed
+  ... 7250/20836 processed, 7246 excluded, 4 pass, 31 s elapsed
+  ... 7500/20836 processed, 7496 excluded, 4 pass, 32 s elapsed
+  ... 7750/20836 processed, 7746 excluded, 4 pass, 32 s elapsed
+  ... 8000/20836 processed, 7996 excluded, 4 pass, 32 s elapsed
+  ... 8250/20836 processed, 8246 excluded, 4 pass, 32 s elapsed
+  ... 8500/20836 processed, 8496 excluded, 4 pass, 32 s elapsed
+  ... 8750/20836 processed, 8746 excluded, 4 pass, 33 s elapsed
+  PASS at N=14189175: best margin -15017/136080 (~-0.110354), T=(3, 5, 7, 11, 13), completed=True
+  ... 9000/20836 processed, 8995 excluded, 5 pass, 35 s elapsed
+  ... 9250/20836 processed, 9245 excluded, 5 pass, 35 s elapsed
+  ... 9500/20836 processed, 9495 excluded, 5 pass, 35 s elapsed
+  PASS at N=14549535: best margin -75523/2488320 (~-0.030351), T=(3, 5, 7, 11, 13, 17, 19), completed=True
+  ... 9750/20836 processed, 9744 excluded, 6 pass, 43 s elapsed
+  ... 10000/20836 processed, 9994 excluded, 6 pass, 43 s elapsed
+  PASS at N=14812875: best margin -49091/2916000 (~-0.016835), T=(3, 5, 7, 11, 19), completed=True
+  ... 10250/20836 processed, 10243 excluded, 7 pass, 45 s elapsed
+  ... 10500/20836 processed, 10493 excluded, 7 pass, 45 s elapsed
+  ... 10750/20836 processed, 10743 excluded, 7 pass, 45 s elapsed
+  ... 11000/20836 processed, 10993 excluded, 7 pass, 45 s elapsed
+  ... 11250/20836 processed, 11243 excluded, 7 pass, 45 s elapsed
+  ... 11500/20836 processed, 11493 excluded, 7 pass, 46 s elapsed
+  PASS at N=15540525: best margin -309949/2851200 (~-0.108708), T=(3, 5, 7, 11, 13, 23), completed=True
+  ... 11750/20836 processed, 11742 excluded, 8 pass, 50 s elapsed
+  ... 12000/20836 processed, 11992 excluded, 8 pass, 50 s elapsed
+  ... 12250/20836 processed, 12242 excluded, 8 pass, 50 s elapsed
+  ... 12500/20836 processed, 12492 excluded, 8 pass, 50 s elapsed
+  PASS at N=16081065: best margin -239261/2903040 (~-0.082417), T=(3, 5, 7, 11, 13, 17), completed=True
+  ... 12750/20836 processed, 12741 excluded, 9 pass, 55 s elapsed
+  ... 13000/20836 processed, 12991 excluded, 9 pass, 55 s elapsed
+  ... 13250/20836 processed, 13241 excluded, 9 pass, 55 s elapsed
+  ... 13500/20836 processed, 13491 excluded, 9 pass, 56 s elapsed
+  ... 13750/20836 processed, 13741 excluded, 9 pass, 56 s elapsed
+  ... 14000/20836 processed, 13991 excluded, 9 pass, 56 s elapsed
+  PASS at N=16787925: best margin -272773/3110400 (~-0.087697), T=(3, 5, 7, 11, 17, 19), completed=True
+  ... 14250/20836 processed, 14240 excluded, 10 pass, 60 s elapsed
+  PASS at N=16891875: best margin -16771/405000 (~-0.041410), T=(3, 5, 7, 11, 13), completed=True
+  ... 14500/20836 processed, 14489 excluded, 11 pass, 62 s elapsed
+  ... 14750/20836 processed, 14739 excluded, 11 pass, 62 s elapsed
+  ... 15000/20836 processed, 14989 excluded, 11 pass, 62 s elapsed
+  ... 15250/20836 processed, 15239 excluded, 11 pass, 62 s elapsed
+  ... 15500/20836 processed, 15489 excluded, 11 pass, 62 s elapsed
+  ... 15750/20836 processed, 15739 excluded, 11 pass, 63 s elapsed
+  PASS at N=17612595: best margin -28487/3041280 (~-0.009367), T=(3, 5, 7, 11, 13, 17, 23), completed=True
+  ... 16000/20836 processed, 15988 excluded, 12 pass, 70 s elapsed
+  ... 16250/20836 processed, 16238 excluded, 12 pass, 71 s elapsed
+  ... 16500/20836 processed, 16488 excluded, 12 pass, 71 s elapsed
+  PASS at N=17972955: best margin -222583/3265920 (~-0.068153), T=(3, 5, 7, 11, 13, 19), completed=True
+  ... 16750/20836 processed, 16737 excluded, 13 pass, 75 s elapsed
+  ... 17000/20836 processed, 16987 excluded, 13 pass, 75 s elapsed
+  PASS at N=18243225: best margin -21353/349920 (~-0.061023), T=(3, 5, 7, 11, 13), completed=True
+  ... 17250/20836 processed, 17236 excluded, 14 pass, 77 s elapsed
+  ... 17500/20836 processed, 17486 excluded, 14 pass, 77 s elapsed
+  ... 17750/20836 processed, 17736 excluded, 14 pass, 77 s elapsed
+  PASS at N=18555075: best margin -12601/181440 (~-0.069450), T=(3, 5, 7, 11, 17), completed=True
+  ... 18000/20836 processed, 17985 excluded, 15 pass, 79 s elapsed
+  ... 18250/20836 processed, 18235 excluded, 15 pass, 79 s elapsed
+  ... 18500/20836 processed, 18485 excluded, 15 pass, 80 s elapsed
+  ... 18750/20836 processed, 18735 excluded, 15 pass, 80 s elapsed
+  ... 19000/20836 processed, 18985 excluded, 15 pass, 80 s elapsed
+  PASS at N=19144125: best margin -43307/691200 (~-0.062655), T=(3, 5, 7, 11, 13, 17), completed=True
+  ... 19250/20836 processed, 19234 excluded, 16 pass, 84 s elapsed
+  ... 19500/20836 processed, 19484 excluded, 16 pass, 84 s elapsed
+  ... 19750/20836 processed, 19734 excluded, 16 pass, 85 s elapsed
+  PASS at N=19594575: best margin -319807/3628800 (~-0.088130), T=(3, 5, 7, 11, 13, 29), completed=True
+  ... 20000/20836 processed, 19983 excluded, 17 pass, 89 s elapsed
+  ... 20250/20836 processed, 20233 excluded, 17 pass, 89 s elapsed
+  ... 20500/20836 processed, 20483 excluded, 17 pass, 89 s elapsed
+  PASS at N=19840275: best margin -207299/3732480 (~-0.055539), T=(3, 5, 7, 13, 17, 19), completed=True
+  ... 20750/20836 processed, 20732 excluded, 18 pass, 93 s elapsed
+done: 20818/20836 new candidates excluded by CRT2; PASS list = [10135125, 11486475, 12837825, 13253625, 14189175, 14549535, 14812875, 15540525, 16081065, 16787925, 16891875, 17612595, 17972955, 18243225, 18555075, 19144125, 19594575, 19840275]; slowest N=14549535 (7.74 s); sieve 15.8 s; total 93.6 s

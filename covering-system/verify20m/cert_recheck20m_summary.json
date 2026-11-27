@@ -1,0 +1,19 @@
+{
+ "stats": {
+  "L2_checked": 20836,
+  "L2_match": 20836,
+  "L3_checked": 10,
+  "L3_match": 10,
+  "CV_checked": 8,
+  "CV_closed": 6
+ },
+ "candidates": 20836,
+ "verified_excluded_N": 20834,
+ "uncovered": [
+  11486475,
+  12837825
+ ],
+ "stray": [],
+ "problems": [],
+ "seconds": 104.8
+}

@@ -1,0 +1,28 @@
+{
+ "lo": 10000000,
+ "limit": 20000000,
+ "my_candidate_count_le_limit": 41497,
+ "my_candidate_count_le_10m": 20661,
+ "my_new_interval_count": 20836,
+ "executor_new_union_count": 20836,
+ "executor_per_file_distinct": {
+  "crt2_batch_10000001_20000000.jsonl": 20836,
+  "crt3_batch_pass20m.jsonl": 10,
+  "certvariant_N11486475.json": 1,
+  "certvariant_N12837825.json": 1,
+  "certvariant_N14189175.json": 1,
+  "certvariant_N15540525.json": 1,
+  "certvariant_N16081065.json": 1,
+  "certvariant_N16787925.json": 1,
+  "certvariant_N17972955.json": 1,
+  "certvariant_N19594575.json": 1,
+  "certvariant_plus_N11486475.json": 1,
+  "certvariant_plus_N12837825.json": 1
+ },
+ "sieve_sample_sigma_mismatches": 0,
+ "subrange_factorisation_count": 414,
+ "subrange_agrees": true,
+ "only_mine": [],
+ "only_theirs": [],
+ "sets_equal": true
+}

@@ -1,0 +1,32 @@
+L2 done (11s): {'L2_checked': 20836, 'L2_match': 20836, 'L3_checked': 0, 'L3_match': 0, 'CV_checked': 0, 'CV_closed': 0}
+L3 done (67s): {'L2_checked': 20836, 'L2_match': 20836, 'L3_checked': 10, 'L3_match': 10, 'CV_checked': 0, 'CV_closed': 0}
+CV N=11486475: closed&verified = False (69s)
+CV N=12837825: closed&verified = False (71s)
+CV N=14189175: closed&verified = True (77s)
+CV N=15540525: closed&verified = True (78s)
+CV N=16081065: closed&verified = True (78s)
+CV N=16787925: closed&verified = True (78s)
+CV N=17972955: closed&verified = True (78s)
+CV N=19594575: closed&verified = True (79s)
+CV done (79s): {'L2_checked': 20836, 'L2_match': 20836, 'L3_checked': 10, 'L3_match': 10, 'CV_checked': 8, 'CV_closed': 6}
+controls: 945 max stage1 sum 157/336 (~0.4673); 12 case (2,3) sum 1 (~1.0000); ok=True
+coverage: 20836 candidates, 20834 with verified exclusion, uncovered 2, stray 0
+{
+ "stats": {
+  "L2_checked": 20836,
+  "L2_match": 20836,
+  "L3_checked": 10,
+  "L3_match": 10,
+  "CV_checked": 8,
+  "CV_closed": 6
+ },
+ "candidates": 20836,
+ "verified_excluded_N": 20834,
+ "uncovered": [
+  11486475,
+  12837825
+ ],
+ "stray": [],
+ "problems": [],
+ "seconds": 104.8
+}
