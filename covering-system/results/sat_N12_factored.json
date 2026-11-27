@@ -1,0 +1,108 @@
+{
+ "N": 12,
+ "encoding": "E-INT factored integer (sat6891885.py)",
+ "pool_mode": "all",
+ "pool_size": 5,
+ "timeout_s": 120,
+ "symbreak": false,
+ "verdict": "SAT",
+ "seconds_total": 0.179,
+ "cases": [
+  {
+   "case": "plain",
+   "verdict": "sat",
+   "seconds": 0.028,
+   "stats": {
+    "solve-eqs-steps": "111",
+    "solve-eqs-elim-vars": "26",
+    "conflicts": "20",
+    "decisions": "44",
+    "propagations": "592",
+    "binary propagations": "401",
+    "final checks": "3",
+    "added eqs": "395",
+    "mk clause": "312",
+    "mk clause binary": "208",
+    "del clause": "210",
+    "minimized lits": "21",
+    "num checks": "1",
+    "mk bool var": "330",
+    "arith eq adapter": "87",
+    "arith-lower": "106",
+    "arith-assert-redundant": "98",
+    "arith-upper": "118",
+    "arith-fixed-eqs": "33",
+    "arith-conflicts": "1",
+    "arith-diseq": "140",
+    "arith-branch": "2",
+    "arith-make-feasible": "70",
+    "arith-pivots": "58",
+    "arith-pivot-row-updates": "45",
+    "arith-pivot-cells": "164",
+    "arith-bp-rows-analyzed": "156",
+    "arith-bp-bound-candidates": "1",
+    "arith-max-columns": "55",
+    "arith-max-rows": "28",
+    "arith-cube-calls": "1",
+    "arith-lcube-calls": "1",
+    "arith-patches": "3",
+    "arith-patches-success": "1",
+    "arith-dio-calls": "1",
+    "pb propagations": "2",
+    "pb predicates": "5",
+    "num allocs": "142855",
+    "rlimit count": "9901",
+    "max memory": "18.13",
+    "memory": "17.28",
+    "time": "0.027"
+   },
+   "classes": [
+    [
+     1,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     8,
+     12
+    ]
+   ]
+  }
+ ],
+ "started": "2026-11-27T12:21:44+0000",
+ "found_classes": [
+  [
+   1,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   8,
+   12
+  ]
+ ],
+ "verify_ok": true,
+ "verify_info": "covers Z (period L=12, 5 classes)"
+}

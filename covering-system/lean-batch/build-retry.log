@@ -1,0 +1,592 @@
+=== Cert8415 ===
+⚠ [2032/2037] Replayed LeanBatch.Counting
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2033/2037] Ran LeanBatch.Counting:irArts
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2034/2037] Replayed LeanBatch.Capacity
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2035/2037] Ran LeanBatch.Capacity:irArts
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2036/2037] Built LeanBatch.Cert8415 (35s)
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: LeanBatch/Cert8415.lean:102:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LeanBatch/Cert8415.lean:105:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [2037/2037] Ran LeanBatch.Cert8415:irArts
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8415.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2037 jobs).
+
+real	0m47.152s
+user	0m14.301s
+sys	0m6.600s
+=== Cert8505 ===
+⚠ [2032/2037] Replayed LeanBatch.Counting
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2033/2037] Ran LeanBatch.Counting:irArts
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2034/2037] Replayed LeanBatch.Capacity
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2035/2037] Ran LeanBatch.Capacity:irArts
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2036/2037] Built LeanBatch.Cert8505 (40s)
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: LeanBatch/Cert8505.lean:102:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LeanBatch/Cert8505.lean:105:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [2037/2037] Ran LeanBatch.Cert8505:irArts
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert8505.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2037 jobs).
+
+real	0m52.904s
+user	0m13.553s
+sys	0m8.854s
+=== Cert9555 ===
+⚠ [2032/2037] Replayed LeanBatch.Counting
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2033/2037] Ran LeanBatch.Counting:irArts
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2034/2037] Replayed LeanBatch.Capacity
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2035/2037] Ran LeanBatch.Capacity:irArts
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2036/2037] Built LeanBatch.Cert9555 (40s)
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: LeanBatch/Cert9555.lean:102:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LeanBatch/Cert9555.lean:105:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [2037/2037] Ran LeanBatch.Cert9555:irArts
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9555.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2037 jobs).
+
+real	0m45.600s
+user	0m15.297s
+sys	0m8.254s
+=== Cert9765 ===
+⚠ [2032/2037] Replayed LeanBatch.Counting
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2033/2037] Ran LeanBatch.Counting:irArts
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2034/2037] Replayed LeanBatch.Capacity
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2035/2037] Ran LeanBatch.Capacity:irArts
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Capacity.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2036/2037] Built LeanBatch.Cert9765 (39s)
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean:84:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: LeanBatch/Cert9765.lean:102:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LeanBatch/Cert9765.lean:105:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [2037/2037] Ran LeanBatch.Cert9765:irArts
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Insert` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Range` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Finset.Pairwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.GCDMonoid.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.GCD.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Int.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Data.Nat.Cast.Order.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LeanBatch/Cert9765.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2037 jobs).
+
+real	0m49.400s
+user	0m15.510s
+sys	0m8.303s

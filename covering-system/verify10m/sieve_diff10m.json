@@ -1,0 +1,18 @@
+{
+ "lo": 5000000,
+ "limit": 10000000,
+ "my_candidate_count_le_limit": 20661,
+ "my_candidate_count_le_5m": 10175,
+ "my_new_interval_count": 10486,
+ "executor_new_union_count": 10486,
+ "executor_per_file_distinct": {
+  "crt2_batch_5000001_10000000.jsonl": 10486,
+  "crt3_batch_pass10m.jsonl": 12
+ },
+ "sieve_sample_sigma_mismatches": 0,
+ "subrange_factorisation_count": 428,
+ "subrange_agrees": true,
+ "only_mine": [],
+ "only_theirs": [],
+ "sets_equal": true
+}

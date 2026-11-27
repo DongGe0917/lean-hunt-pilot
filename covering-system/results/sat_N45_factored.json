@@ -1,0 +1,24 @@
+{
+ "N": 45,
+ "encoding": "E-INT factored integer (sat6891885.py)",
+ "pool_mode": "odd",
+ "pool_size": 5,
+ "timeout_s": 120,
+ "symbreak": false,
+ "verdict": "UNSAT",
+ "seconds_total": 0.047,
+ "cases": [
+  {
+   "case": "plain",
+   "verdict": "unsat",
+   "seconds": 0.0,
+   "stats": {
+    "num allocs": "12281",
+    "rlimit count": "780",
+    "max memory": "17.15",
+    "memory": "17.15"
+   }
+  }
+ ],
+ "started": "2026-11-27T12:21:44+0000"
+}

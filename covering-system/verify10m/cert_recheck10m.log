@@ -1,0 +1,21 @@
+L2 done (6s): {'L2_checked': 10486, 'L2_match': 10486, 'L3_checked': 0, 'L3_match': 0}
+L3 done (28s): {'L2_checked': 10486, 'L2_match': 10486, 'L3_checked': 12, 'L3_match': 12}
+coverage: 10486 candidates, 10485 with verified exclusion, uncovered 1, stray 0
+{
+ "stats": {
+  "L2_checked": 10486,
+  "L2_match": 10486,
+  "L3_checked": 12,
+  "L3_match": 12
+ },
+ "candidates": 10486,
+ "verified_excluded_N": 10485,
+ "uncovered": [
+  6891885
+ ],
+ "stray": [],
+ "problems": [
+  "candidates without verified exclusion: [6891885]"
+ ],
+ "seconds": 31.4
+}

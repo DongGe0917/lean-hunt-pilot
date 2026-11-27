@@ -1,0 +1,27 @@
+{
+ "N": 6891885,
+ "level3_margin_full_relaxed": "-2053/209920",
+ "level3_margin_no81_relaxed": "-13477/967680",
+ "n_signatures_p3": 23,
+ "exact_max_sum": "211973/209920",
+ "argmax": {
+  "A_count": 41,
+  "g": [
+   41,
+   27,
+   9,
+   3,
+   1
+  ]
+ },
+ "w": [
+  "8477/46080",
+  "7801/9216",
+  "7801/9216",
+  "7801/9216",
+  "7801/9216"
+ ],
+ "agrees_with_executor_record": true,
+ "not_excluded_by_level3_exact": true,
+ "seconds": 4.3
+}

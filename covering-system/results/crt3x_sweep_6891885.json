@@ -1,0 +1,20 @@
+{
+ "N": 6891885,
+ "verdict": "PASS",
+ "best_exact_max_sum": "211973/209920",
+ "best_F": [
+  3,
+  5,
+  7,
+  9,
+  11,
+  13,
+  17,
+  27,
+  81
+ ],
+ "best_margin": "-2053/209920",
+ "subsets_tried": 511,
+ "note": "exact worst case over local configurations at p=3 for every prime-power forcer family F; level-3 framework exhausted for this N",
+ "elapsed_s": 2.973
+}

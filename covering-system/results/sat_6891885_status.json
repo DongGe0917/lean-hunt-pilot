@@ -1,0 +1,12 @@
+{
+ "N": 6891885,
+ "phase": "building",
+ "case": "plain",
+ "pool_size": 159,
+ "n_projection_bools": 8080,
+ "leaves_done": 50000,
+ "leaves_total": 6891885,
+ "elapsed_s": 1185.6,
+ "pid": 14055,
+ "updated": "2026-11-27T12:44:15+0000"
+}

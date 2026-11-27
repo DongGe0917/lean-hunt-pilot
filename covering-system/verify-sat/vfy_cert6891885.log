@@ -1,0 +1,9 @@
+OK  rho tables (bitmask path) == certificate JSON 
+OK  stage1: 64 case sums identical, open set identical open=[[3, 5, 7, 11, 13], [3, 5, 7, 11, 13, 17]]
+OK  stage2: 8 node sums identical 
+OK  stage3: 40 node sums identical 
+OK  stage4: 224 node sums identical 
+OK  stage5: 40 tower branches, weights exact, all weighted sums < 1 worst=720707/737280 ~0.977521
+OK  control 945: all prime cases excluded max sum=157/336 ~0.4673
+OK  control 12: classic-cover case U={2,3} NOT excluded (sum >= 1) sum=1 ~1.0000
+INDEPENDENT VERIFICATION: ALL OK

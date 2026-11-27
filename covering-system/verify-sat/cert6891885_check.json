@@ -1,0 +1,47 @@
+{
+ "target": 6891885,
+ "all_checks_ok": true,
+ "checks": [
+  {
+   "check": "rho tables (bitmask path) == certificate JSON",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stage1: 64 case sums identical, open set identical",
+   "ok": true,
+   "detail": "open=[[3, 5, 7, 11, 13], [3, 5, 7, 11, 13, 17]]"
+  },
+  {
+   "check": "stage2: 8 node sums identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stage3: 40 node sums identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stage4: 224 node sums identical",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stage5: 40 tower branches, weights exact, all weighted sums < 1",
+   "ok": true,
+   "detail": "worst=720707/737280 ~0.977521"
+  },
+  {
+   "check": "control 945: all prime cases excluded",
+   "ok": true,
+   "detail": "max sum=157/336 ~0.4673"
+  },
+  {
+   "check": "control 12: classic-cover case U={2,3} NOT excluded (sum >= 1)",
+   "ok": true,
+   "detail": "sum=1 ~1.0000"
+  }
+ ],
+ "worst_tower_weighted_sum": "720707/737280"
+}

@@ -1,0 +1,23 @@
+import LeanBatch
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_1575
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_2205
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_2835
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_3465
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_4095
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_4725
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_5355
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_5775
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_5985
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_6435
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_6615
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_6825
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_7245
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_7425
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_7875
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_8085
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_8415
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_8505
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_8925
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_9135
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_9555
+#print axioms CoverBatch.no_odd_covering_lcm_dvd_9765
