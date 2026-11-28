@@ -1,14 +1,14 @@
-# Odd covering systems, cumulative release (phases 1–4): lcm > 11,486,474 by exact-rational certificates; all 23 candidates ≤ 10,000 kernel-certified in Lean
+# Odd covering systems, cumulative release (phases 1–5): lcm > 11,486,474 by exact-rational certificates; all 23 candidates ≤ 10,000 kernel-certified in Lean
 
 *English first, 中文在后 (Chinese version below).*
 
 **Authors:** DG-Industry & Muse-Zarcy
 
-This repository is the cumulative release of the odd covering system project (Erdős–Selfridge conjecture, Erdős problem #7: no covering system with distinct odd moduli > 1 exists). **It is the merged cumulative edition: the contents of the original phase-1 repository (`odd-covering-bound-5m`) have been merged into this repository, which is now self-contained and carries the complete materials of all four phases** — including the phase-1 `lean945` project, the `verify5m/` independent re-verification, the phase-1 certificate records and progress reports, and the first practice batch. Phase 1 excluded every candidate lcm ≤ 5,000,000 and kernel-certified the case N = 945 in Lean; phase 2 raised the seamless bound to 6,891,884 and proved that the remaining breakpoint N = 6,891,885 is a limit of the certificate framework then in use; phase 3 broke that breakpoint with a new method and completed the Lean certification of all candidates ≤ 10,000; **phase 4 (this update) pushed the computation to 2·10⁷, raised the seamless bound to 11,486,474, and isolated exactly two breakpoints that the current framework provably cannot close (details below).**
+This repository is the cumulative release of the odd covering system project (Erdős–Selfridge conjecture, Erdős problem #7: no covering system with distinct odd moduli > 1 exists). **It is the merged cumulative edition: the contents of the original phase-1 repository (`odd-covering-bound-5m`) have been merged into this repository, which is now self-contained and carries the complete materials of all five phases** — including the phase-1 `lean945` project, the `verify5m/` independent re-verification, the phase-1 certificate records and progress reports, and the first practice batch. Phase 1 excluded every candidate lcm ≤ 5,000,000 and kernel-certified the case N = 945 in Lean; phase 2 raised the seamless bound to 6,891,884 and proved that the remaining breakpoint N = 6,891,885 is a limit of the certificate framework then in use; phase 3 broke that breakpoint with a new method and completed the Lean certification of all candidates ≤ 10,000; **phase 4 pushed the computation to 2·10⁷, raised the seamless bound to 11,486,474, and isolated exactly two breakpoints that the current framework provably cannot close (details below). Phase 5 (this update) attacked the first breakpoint with a new SAT encoding — the main run was interrupted by a machine replacement and is sealed undecided, so the bound is unchanged and both breakpoints remain open — and extended the parallel lines (pendulum milestone 4; the Kummer-criterion finite-check foundation).**
 
 *Version note on the name: the repository name `odd-covering-bound-10m` dates from phase 3, when the bound stood at 10⁷; the bound has since moved to 11,486,474 and the name is kept for continuity.*
 
-This update also adds two parallel lines of the same pilot programme as separate directories: `pendulum/` (milestone 3 of the Physlib Simple Pendulum period theorem, formalised in Lean) and `eop/` (the equal-correlation family for entanglement-of-purification additivity: numerical roadmarks, a proved reduction lemma, a precise blocker list, and a Lean formalisation of the Gram-spectrum algebra). They are independent of the covering-system result; see their sections below.
+The phase-4 update added two parallel lines of the same pilot programme as separate directories: `pendulum/` (the Physlib Simple Pendulum period theorem, formalised in Lean — milestone 3 in phase 4, milestone 4 added in phase 5) and `eop/` (the equal-correlation family for entanglement-of-purification additivity: numerical roadmarks, a proved reduction lemma, a precise blocker list, and a Lean formalisation of the Gram-spectrum algebra). Phase 5 adds a third directory, `kummer/` (the finite-check foundation for Kummer's criterion, from the lefttosolve practice line). These lines are independent of the covering-system result; see their sections below.
 
 ## Main result — and exactly what it is (and is not)
 
@@ -46,7 +46,19 @@ The certificate (`covering-system/results/sat_N6891885_certvariant.json`, produc
 
 **Independent verification (all phases).** Each phase's computation was re-checked by a separately written codebase sharing no code with the search pipeline: candidate lists recomputed from scratch with zero set difference (10,175 up to 5·10⁶; 10,486 in the new range of phase 2; 20,836 in the new range of phase 4, cumulative 41,497 up to 2·10⁷), and every recorded certificate recomputed with margins agreeing verbatim — phase 1: 10,211/10,211; phase 2 new range: level 2 10,486/10,486, level 3 12/12; phase 3 breakpoint: full agreement as above; **phase 4 (`covering-system/verify20m/`): level-2 certificates 20,836/20,836, level-3 10/10, case-split variant files 8 checked with the 6 claimed exclusions confirmed closed, and the set of not-excluded candidates confirmed to be exactly {11,486,475, 12,837,825}** (100% agreement throughout).
 
-**SAT cross-check (undecided, not used).** A SAT encoding effort (E-INT encoding, `covering-system/sat6891885.py`, design notes in `sat6891885_encoding.md`) was validated on controls — N = 12 SAT with a verified covering, 45 and 105 UNSAT, 945 UNSAT in 1081 s, consistent with the earlier Boolean encoding — but the main run for 6,891,885 did not finish building its model within the allotted time and is **sealed as undecided** (status in `covering-system/results/sat_6891885_status.json`). No conclusion in this repository rests on it; it is retained only as a cross-check channel.
+**SAT line (phases 3 and 5): solver-grade cross-checks only.** Every SAT verdict below is a *solver conclusion* — neither a Lean kernel certification nor an exact-rational certificate — and is labelled separately wherever it appears. No conclusion in this repository rests on SAT.
+
+*Phase 3 (E-INT encoding).* The first encoding (`covering-system/sat6891885.py`, design notes in `sat6891885_encoding.md`) was validated on controls — N = 12 SAT with a verified covering, 45 and 105 UNSAT, 945 UNSAT in 1081 s, consistent with the earlier Boolean encoding — but the main run for 6,891,885 did not finish building its model within the allotted time and is **sealed as undecided** (status in `covering-system/results/sat_6891885_status.json`). The root cause was the encoding itself: it materialised one clause per leaf at ≈ 82 leaves/s (575,000 of 6,891,885 leaves built in 7,031 s), never reaching the solver.
+
+*Phase 5 (E-CEGAR encoding, `covering-system/sat_cegar.py`; full report `covering-system/进展-07.md`).* The new encoding removes the bottleneck by never materialising leaf clauses: the master problem carries only CRT projection variables with consistency and downward-closure clauses, and covering clauses are generated lazily — each candidate assignment is checked for exact coverage over the full leaf space by integer bitsets (≈ 1 s per check at N = 6,891,885), and only genuinely uncovered leaves generate a clause. The effective leaf-processing rate is 10⁶–10⁷ leaves/s (4–5 orders of magnitude above E-INT), and the master problem for the breakpoint (8,591 variables, 79,933 clauses) builds in seconds. Validation, before any breakpoint run:
+
+- **Small-N audit, 9/9:** an independent backtracking decider (`covering-system/sat_cegar_audit.py`) agrees case by case — N = 12/24/36 SAT (the N = 12 solution independently verified as a genuine covering), 45/105/135/189/225/315 UNSAT.
+- **945 regression:** UNSAT in 77–102 s (Glucose4; the phase-1/3 encodings took 435 s and 1081 s), independently reproduced by a second solver (Glucose3, 160 s, with identical iteration/leaf/clause counts: 3 iterations, 256 leaves, 9,571 clauses). Both case CNFs are included for independent re-checking (`covering-system/results/sat_N945_cegar_caseA.cnf`, `sat_N945_cegar_caseB.cnf`).
+- **6,891,885 regression:** did **not** reproduce UNSAT within a 2,700 s budget — case A reached iteration 3 (512 leaves, 422,942 clauses, 89,647 variables) still open — and is sealed UNKNOWN with the full three-attempt record in `covering-system/results/sat_N6891885_cegar_final.json`. That N is already excluded by the phase-3 exact-rational certificate, so no existing conclusion is affected; the pre-breakpoint gate was met via the small-N controls and the modelling-rate improvement instead.
+
+Four genuine bugs were found and fixed en route (an unsound prime-power projection clause family, caught by the N = 12 control; a quadratic big-integer division freeze in the checker; a missing `clear_interrupt` producing false UNKNOWNs; retry chains overrunning the total budget) — all recorded in `进展-07.md` §2.1.
+
+*Breakpoint main run (N = 11,486,475): interrupted, sealed UNKNOWN.* The run was launched detached (nohup) on 2026-11-28 with a 10,800 s budget. Its last checkpoint — case A, iteration 4: 768 leaves, 584,509 clauses, 155,279 variables, 118.1 s elapsed (status file included as `covering-system/results/sat_11486475_status.json`) — shows normal progress, but the machine was then replaced (VM swap) and the process died before writing any final record, case CNFs, or log output. The outcome is therefore **UNKNOWN by interruption, not a solver verdict**: the breakpoint was **not** excluded, no candidate covering was produced, **the seamless bound is unchanged (lcm > 11,486,474), and both breakpoints remain open**. A conclusion requires a re-run in a stable environment.
 
 **Positioning — please read before citing.** Larger bounds have been *claimed* in unrefereed venues: a preprint posted on the Erdős Problems forum claims no lcm below **11,486,475**, and M. Schroeder's Zenodo preprints claim ω(L) ≥ 9, hence L ≥ 9.7×10⁹. Neither claim is peer-reviewed or, to our knowledge, independently verified. Note the precise relationship to the forum claim: its asserted threshold is exactly 11,486,475, and the first candidate it leaves unproven is that same number — which is precisely our first breakpoint. What this repository adds is that **everything strictly below that threshold is now excluded by explicit, individually re-checkable exact-rational certificates with a full independent re-verification**; the forum preprint's own argument for the range below 11,486,475 is not accompanied by per-candidate certificates of this kind, to our knowledge. This result is presented as an independently re-checked per-candidate exact-rational exclusion — *not* as an unconditional record.
 
@@ -61,9 +73,13 @@ Acceptance evidence: after deleting `.lake/build`, a clean serial rebuild of all
 
 Scope reminder: the Lean certification reaches lcm ≤ 10,000 only. Everything above 10,000 in this repository is exact-rational certificate level, not kernel-checked.
 
-## Parallel line: Simple Pendulum milestone 3 (Physlib)
+## Parallel line: Simple Pendulum milestones 3 + 4 (Physlib)
 
-`pendulum/` contains a working copy of one new file written for the upstream Physlib project — `Descent.lean`, whose upstream path is `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` — together with its progress report (`pendulum/进展-02.md`, Chinese) and a README note. **It has not been submitted upstream.** It completes **milestone 3** of the Simple Pendulum period theorem ($T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$) in the sense of the TODO in upstream `PeriodFormula.lean`: the quarter period as the first hitting time of θ = 0 for the motion released from rest. In detail (604 lines, 23 declarations, all `lemma`, no `sorry`): the angle is strictly antitone on $[0, \mathrm{quarterPeriod}]$ with negative angular velocity before arrival (descent monotonicity), and the set of positive zeros is nonempty with its infimum as its least element (`isLeast_quarterPeriod`). Acceptance: builds against upstream master `1c3c16e` under Lean 4.36.0 (6669 jobs); `#print axioms` for the 11 main declarations gives exactly [propext, Classical.choice, Quot.sound]. Milestones 4–6 (integral formula, elliptic substitution, assembly) are not done; a feasibility assessment is in the progress report.
+`pendulum/` contains working copies of two new files written for the upstream Physlib project — `Descent.lean` and `Quadrature.lean`, whose upstream paths are `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` and `…/Quadrature.lean` — together with their progress reports (`pendulum/进展-02.md`, `pendulum/进展-03.md`, Chinese) and a README note. **Neither has been submitted upstream.** They complete **milestones 3 and 4** of the Simple Pendulum period theorem ($T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$) in the sense of the TODO in upstream `PeriodFormula.lean`.
+
+**Milestone 3** (phase 4): the quarter period as the first hitting time of θ = 0 for the motion released from rest. In detail (604 lines, 23 declarations, all `lemma`, no `sorry`): the angle is strictly antitone on $[0, \mathrm{quarterPeriod}]$ with negative angular velocity before arrival (descent monotonicity), and the set of positive zeros is nonempty with its infimum as its least element (`isLeast_quarterPeriod`). Acceptance: builds against upstream master `1c3c16e` under Lean 4.36.0 (6669 jobs); `#print axioms` for the 11 main declarations gives exactly [propext, Classical.choice, Quot.sound].
+
+**Milestone 4** (phase 5): the quarter period as a definite integral, $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$ (main result `quarterPeriod_eq_integral` in `Quadrature.lean`, 580 lines, 14 lemmas; statement aligned verbatim with the TODO skeleton). The proof takes the square root of the energy first integral along the descent, proves integrability of the singular integrand by the comparison estimate $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$ with an explicit constant, and performs the time-to-angle change of variables on a truncated descent first — Mathlib has no improper-integral substitution lemma for singular endpoints — before letting the truncation tend to zero. Acceptance: module build succeeds (6671 jobs in the dependency closure), the file itself with zero errors and zero warnings; `#print axioms` for the 6 main declarations gives exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no `native_decide`. (Verification scope, as for milestone 3: target module + dependency closure; full-repo build and `lint_all` not run.) **Next is milestone 5** (elliptic substitution to $\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$): the updated assessment in `进展-03.md` §4 finds the convergence side largely discharged by milestone 4's integrability work and the truncated-substitution framework reusable, with the main remaining risk in Mathlib's sparse `completeEllipticK` API; milestone 6 (assembly + global existence) remains the hardest step and is independent of milestone 5.
 
 ## Parallel line: entanglement of purification on the equal-correlation family
 
@@ -93,9 +109,18 @@ An unfinished attempt at `¬IsRegularPrime 37` itself is included for the record
 - **Attempt archived, not a proof:** `Erdos672.erdos_672.variants.oblath` (Obláth) — definitions ported and elaborated, proof route mapped (the remaining case reduces to x⁴+z⁴=2y⁴ and Fermat-style descent), but `Batch2/Erdos672Attempt.lean` contains `sorry` and is explicitly **not** counted as a result.
 - Three further targets were analysed and not started, with reasons recorded; see `lefttosolve-batch2/进展-L2.md` for the full audit trail.
 
+## Practice line, phase 5: Kummer's criterion — the finite-check foundation
+
+`kummer/` is a standalone Lean project (Mathlib v4.36.0) laying the foundation for **Kummer's criterion** — `IsRegularPrime p ↔ ∀ k ∈ Finset.Icc 2 (p - 3), Even k → ¬ (p : ℤ) ∣ (bernoulli' k).num`, an open problem listed on lefttosolve.com (statement from google-deepmind/formal-conjectures; not in Mathlib). This phase deliberately does not attack the criterion itself; it completes the right-hand side (RHS) and maps what the proof of the equivalence still needs. Full report: `kummer/进展-L3.md` (Chinese); summary note: `kummer/README.md`.
+
+- **One general finite-check theorem:** `kummerRHS_iff_check (p : ℕ) : KummerRHS p ↔ kummerCheck p = true` holds for *every* `p`, so any concrete prime's RHS is now this theorem plus a single kernel `decide`, replacing batch 1's per-prime hand proofs. A statement audit (8 items) confirms the upstream statement matches the textbook criterion (with `Even k` load-bearing, and a fidelity note that LHS transcriptions must keep the `[Fact p.Prime]` argument).
+- **Computation layer:** the natural ℚ-valued Bernoulli DP was proved correct but turned out to be kernel-unevaluable — the Lean kernel cannot reduce `Rat.add`/`Rat.mul` at all — so the project rerouted to an integer-pair DP (`bernoulli'_num_eq_int`), using only kernel-reducible ℤ/ℕ arithmetic.
+- **New kernel-certified instances:** RHS true for **p = 41, 43, 47** (new), alongside the recovered batch-1 range (5–31), the vacuous boundary cases p = 2, 3, the recovered ¬RHS(37) (witness k = 32), and a new **¬RHS(59)** (witness k = 44; 59 is the next irregular prime after 37). All 17 headline theorems report `#print axioms` = exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no `native_decide`, no `Lean.ofReduceBool`.
+- **The criterion itself is not near-term reachable:** its proof needs three bridges absent from Mathlib — (i) the h⁻ formula (relative class number via L(1, χ) and generalised Bernoulli numbers B_{1,χ}, both absent), (ii) the congruence step translating h⁻ divisibility into Bernoulli-numerator divisibility, and (iii) the h⁺ side via the cyclotomic-unit index theorem (only basic cyclotomic units exist). Stickelberger and Herbrand–Ribet are likewise absent. The RHS side is now completely parameterised, so if any bridge lands, the class-number side can be attached to it.
+
 ## How to reproduce
 
-Requirements: Python 3 with `fractions` (standard library); `z3-solver` for the LP proposals inside the case-split certificates and the optional SAT cross-checks. Lean projects need Lean 4.36.0 + Mathlib (`lake exe cache get`, then `lake build`). The EoP numerics need `numpy`/`scipy` and `mpmath`.
+Requirements: Python 3 with `fractions` (standard library); `z3-solver` for the LP proposals inside the case-split certificates and the optional SAT cross-checks; `python-sat` (Glucose4/Glucose3) for the phase-5 E-CEGAR line. Lean projects need Lean 4.36.0 + Mathlib (`lake exe cache get`, then `lake build`). The EoP numerics need `numpy`/`scipy` and `mpmath`.
 
 ```bash
 cd covering-system
@@ -113,7 +138,12 @@ cd verify5m && python3 vfy_certs.py   # independent re-check of the ≤5·10^6 c
 cd ../verify10m && python3 vfy_certs10m.py  # independent re-check of the phase-2 range
 cd ../verify-sat && python3 vfy_cert6891885.py  # independent re-check of the breakpoint certificate
 cd ../verify20m && python3 vfy_sieve20m.py && python3 vfy_certs20m.py  # phase-4 re-checks
+python3 sat_cegar.py          # phase-5 E-CEGAR encoding: controls + 945 regression (see 进展-07.md)
+python3 sat_cegar_audit.py    # 9-case cross-audit vs the independent backtracking decider
+cd ../kummer && lake build    # Kummer finite-check foundation (Lean 4.36.0; see kummer/README.md)
 ```
+
+The pendulum files build inside a Physlib checkout with `Descent.lean` / `Quadrature.lean` placed at their upstream paths: `lake build Physlib.ClassicalMechanics.Pendulum.SimplePendulum.Quadrature`.
 
 Recorded outputs live in `covering-system/results/` (one JSON object per candidate: certificate family, margin as an exact fraction, verdict).
 
@@ -129,15 +159,17 @@ Recorded outputs live in `covering-system/results/` (one JSON object per candida
 | `covering-system/crt3_flex.py`, `crt3x_exact.py`, `crt3x_sweep.py` | forcing-family subset sweep; exact worst-case computation behind the framework-limit result |
 | `covering-system/sat6891885_certvariant.py` | phase-3 breakpoint certificate: translation-symmetry case split + weighted counting |
 | `covering-system/sat6891885.py`, `sat6891885_encoding.md`, `workline1.md` | E-INT SAT encoding, design notes, phase-3 work log (SAT line sealed undecided) |
-| `covering-system/results/` | per-candidate certificate records (jsonl/json), breakpoint certificates, SAT control results and run status, logs |
+| `covering-system/sat_cegar.py`, `sat_cegar_audit.py` | phase-5 E-CEGAR lazy-clause SAT encoding and its independent backtracking cross-audit (solver-grade only) |
+| `covering-system/results/` | per-candidate certificate records (jsonl/json), breakpoint certificates, SAT control results and run status (incl. phase 5: 945 case CNFs, the 6,891,885 regression record, the interrupted breakpoint run's last status checkpoint), logs |
 | `covering-system/verify5m/` | phase-1 independent re-verification code and report (`验证报告.md`) for the ≤ 5·10⁶ range |
 | `covering-system/verify10m/` | independent re-verification code and summaries for the phase-2 range |
 | `covering-system/verify-sat/` | independent re-verification of the breakpoint certificate |
 | `covering-system/verify20m/` | phase-4 independent re-verification: sieve recount (`sieve_diff20m.json`), certificate re-check (`cert_recheck20m_summary.json`, detail jsonl), code and logs |
 | `covering-system/lean945/` | phase-1 Lean project kernel-certifying N = 945 (`axioms.txt`; report `进展-03A.md` inside) |
 | `covering-system/lean-batch/` | Lean project certifying the 22 candidates ≠ 945 up to 10,000 (`axioms.txt`, `batch_status.md`, `gen_certs.py`) |
-| `covering-system/进展-01.md`, `进展-02.md`, `进展-03B.md`, `进展-04.md`, `进展-05.md`, `进展-06.md` | full progress reports for phases 1–4 (Chinese; the phase-3A Lean report is `lean945/进展-03A.md`) |
-| `pendulum/` | Simple Pendulum milestone 3: `Descent.lean` (working copy of the upstream-path file), README note, `进展-02.md` report (Chinese) |
+| `covering-system/进展-01.md`, `进展-02.md`, `进展-03B.md`, `进展-04.md`, `进展-05.md`, `进展-06.md`, `进展-07.md` | full progress reports for phases 1–5 (Chinese; the phase-3A Lean report is `lean945/进展-03A.md`) |
+| `pendulum/` | Simple Pendulum milestones 3 + 4: `Descent.lean`, `Quadrature.lean` (working copies of the upstream-path files), README note, `进展-02.md` and `进展-03.md` reports (Chinese) |
+| `kummer/` | Kummer's criterion, phase 1 (finite-check foundation): standalone Lean project (`Kummer/*.lean`, `Axioms.lean` audit), README note, `进展-L3.md` report (Chinese) |
 | `eop/` | EoP equal-correlation family: `进展-03.md` report (Chinese), `scan_family.py` + `family_scan.json` (high-precision values and U(16) optimisation), `relax.py` + `relax_results.json` (relaxation (R) tightness diagnostics), `lean/` (Gram-spectrum algebra formalisation, `axioms.txt`) |
 | `lefttosolve/` | practice batch 1 Lean project (`proj/`, sources only), `选题单.md` selection audit and `进展-L.md` full report (Chinese) |
 | `lefttosolve-batch2/` | practice batch 2 Lean project (sources only), `进展-L2.md` full report (Chinese) |
@@ -150,15 +182,15 @@ MIT (see `LICENSE`). Practice-line statements originate from google-deepmind/for
 
 ---
 
-# 奇数覆盖系 · 累计发布（一至四期）：精确有理数证书排除至 lcm > 11,486,474；≤10000 的 23 个候选全部获 Lean 内核认证
+# 奇数覆盖系 · 累计发布（一至五期）：精确有理数证书排除至 lcm > 11,486,474；≤10000 的 23 个候选全部获 Lean 内核认证
 
 **作者：** DG-Industry 与 Muse-Zarcy
 
-本仓库是奇数覆盖系项目（Erdős–Selfridge 猜想，Erdős 问题 #7：不存在模互异、奇、且 >1 的覆盖系）的累计发布。**本仓为累计合并版：原第一期仓库（odd-covering-bound-5m）的内容已全部并入本仓，本仓自包含、含四期全部材料**——包括一期的 `lean945` 项目、`verify5m/` 独立复核、500 万阶段的证书记录与进展报告、练手线第一批。第一期排除了全部 lcm 候选 ≤ 5,000,000 并在 Lean 中内核认证了 N = 945 一例；第二期把无缝下界推到 6,891,884，并证明剩余断点 N = 6,891,885 是当时证书框架的上限；第三期用新方法攻克断点，并补齐 ≤10000 全部候选的 Lean 认证；**第四期（本次更新）把计算推进到 2·10⁷、无缝下界提高到 11,486,474，并分离出恰好两个当前框架可证关不掉的断点（见下）。**
+本仓库是奇数覆盖系项目（Erdős–Selfridge 猜想，Erdős 问题 #7：不存在模互异、奇、且 >1 的覆盖系）的累计发布。**本仓为累计合并版：原第一期仓库（odd-covering-bound-5m）的内容已全部并入本仓，本仓自包含、含五期全部材料**——包括一期的 `lean945` 项目、`verify5m/` 独立复核、500 万阶段的证书记录与进展报告、练手线第一批。第一期排除了全部 lcm 候选 ≤ 5,000,000 并在 Lean 中内核认证了 N = 945 一例；第二期把无缝下界推到 6,891,884，并证明剩余断点 N = 6,891,885 是当时证书框架的上限；第三期用新方法攻克断点，并补齐 ≤10000 全部候选的 Lean 认证；**第四期把计算推进到 2·10⁷、无缝下界提高到 11,486,474，并分离出恰好两个当前框架可证关不掉的断点（见下）。第五期（本次更新）换 SAT 新编码攻坚第一个断点——主跑因机器更换中断、按未决封存，下界不变、两个断点仍开放——并推进并行线（单摆里程碑 4、Kummer 判则有限检查地基）。**
 
 *关于仓库名的一句说明：仓库名 `odd-covering-bound-10m` 是第三期时（下界在 10⁷）起的；下界现已推进到 11,486,474，名字保留沿革、不再与界字面对应。*
 
-本次更新还以独立目录加入同一试点项目的两条并行线：`pendulum/`（Physlib 单摆周期定理的里程碑 3，Lean 形式化）与 `eop/`（纯化纠缠可加性的等关联族：数值路标、一条已证的约化引理、精确的卡点清单、以及 Gram 谱代数的 Lean 形式化）。两条线与覆盖系主结果相互独立，各见其节。
+第四期更新还以独立目录加入同一试点项目的两条并行线：`pendulum/`（Physlib 单摆周期定理，Lean 形式化——四期里程碑 3、五期续里程碑 4）与 `eop/`（纯化纠缠可加性的等关联族：数值路标、一条已证的约化引理、精确的卡点清单、以及 Gram 谱代数的 Lean 形式化）。第五期再加第三个目录 `kummer/`（Kummer 判则有限检查地基，出自练手线）。这些线与覆盖系主结果相互独立，各见其节。
 
 ## 主结果——及其确切定位
 
@@ -196,7 +228,19 @@ $$\operatorname{lcm} > 11{,}486{,}474.$$
 
 **独立复核（四期汇总）。** 每期的计算都由与搜索管线零代码共享的另一套代码复核：候选列表从头重算、集合差为零（≤5·10⁶ 恰 10,175 个；二期新区间恰 10,486 个；四期新区间恰 20,836 个，累计 ≤2·10⁷ 共 41,497 个）；全部已记录证书逐条复算、margin 逐字一致——一期 10,211/10,211；二期新区间二级 10,486/10,486、三级 12/12；三期断点如上全过；**四期（`covering-system/verify20m/`）：二级证书 20,836/20,836、三级 10/10、分情形变体文件 8 份已查且所声称的 6 个排除确认关闭，未排除候选集确认恰为 {11,486,475, 12,837,825}**（全程 100%）。
 
-**SAT 互校验线（未决，不作依据）。** SAT 编码工作（E-INT 编码 `covering-system/sat6891885.py`，设计说明 `sat6891885_encoding.md`）已在对照例上验证——N = 12 为 SAT 且解经核验为真覆盖，45、105 为 UNSAT，945 为 UNSAT（1081 秒，与早期布尔编码的已知结果一致）——但 6,891,885 的主跑在时限内未建完模，**按未决封存**（状态见 `covering-system/results/sat_6891885_status.json`）。本仓库没有任何结论依赖它；保留它仅作互校验通道。
+**SAT 线（三期与五期）：仅作求解器级互校验。** 本节一切 SAT 判定均为*求解器结论*——既非 Lean 内核认证、亦非精确有理数证书——凡出现处均分开标注。本仓库没有任何结论依赖 SAT。
+
+*三期（E-INT 编码）。* 第一版编码（`covering-system/sat6891885.py`，设计说明 `sat6891885_encoding.md`）已在对照例上验证——N = 12 为 SAT 且解经核验为真覆盖，45、105 为 UNSAT，945 为 UNSAT（1081 秒，与早期布尔编码的已知结果一致）——但 6,891,885 的主跑在时限内未建完模，**按未决封存**（状态见 `covering-system/results/sat_6891885_status.json`）。死因在编码本身：逐叶物化子句约 82 叶/秒（7,031 秒只建成 6,891,885 叶中的 575,000 叶），根本到不了求解阶段。
+
+*五期（E-CEGAR 编码，`covering-system/sat_cegar.py`；完整报告 `covering-system/进展-07.md`）。* 新编码永不物化叶子句，瓶颈消除：主问题只含 CRT 投影变量与一致性、向下闭包两族子句，覆盖子句惰性生成——每个候选赋值用整数位集在全叶空间上做精确覆盖检查（N = 6,891,885 时约 1 秒/次），只有真未覆盖的叶才生成子句。有效叶处理速率 10⁶–10⁷ 叶/秒，较旧编码提升 4–5 个数量级；断点的主问题（8,591 变量、79,933 子句）秒级建成。攻断点前的验证：
+
+- **小 N 审计 9/9：** 与独立回溯判定器（`covering-system/sat_cegar_audit.py`）逐例一致——12/24/36 为 SAT（N = 12 的解经独立验算为真覆盖），45/105/135/189/225/315 为 UNSAT；
+- **945 回归：** UNSAT，77–102 秒（Glucose4；一期/三期旧编码为 435 秒与 1081 秒），且经第二求解器 Glucose3 独立复现（160 秒，迭代/叶/子句数逐项一致：3 轮、256 叶、9,571 子句）。两情形 CNF 已随仓发布供独立复核（`covering-system/results/sat_N945_cegar_caseA.cnf`、`sat_N945_cegar_caseB.cnf`）；
+- **6,891,885 回归：** 2,700 秒预算内**未**复现 UNSAT——情形 A 推进到第 3 轮（512 叶、422,942 子句、89,647 变量）仍未决，按 UNKNOWN 封存（三轮尝试全记录在 `covering-system/results/sat_N6891885_cegar_final.json`）。该 N 已由三期精确有理数证书排除，既有结论不受影响；断点前的门槛改由小 N 对照全过 + 建模速率提升达标。
+
+途中抓出并修掉四个真 bug（素数幂投影子句不健全——由 N = 12 对照当场抓出；检查器大整数除法平方复杂度挂死；中断后未 clear_interrupt 致假 UNKNOWN；重试链越过总预算），全记录见 `进展-07.md` §2.1。
+
+*断点主跑（N = 11,486,475）：中断，UNKNOWN 封存。* 主跑于 2026-11-28 以 nohup detached 启动，预算 10,800 秒。最后检查点——情形 A 第 4 轮：768 叶、584,509 子句、155,279 变量、已用 118.1 秒（状态文件随仓发布：`covering-system/results/sat_11486475_status.json`）——显示推进正常，但其后机器被更换（VM 替换），进程在写出任何最终记录、情形 CNF 与日志之前终止。结局因此是**中断导致的 UNKNOWN，不是求解器判定**：断点**未被排除**、无候选覆盖系产生、**无缝界不变（lcm > 11,486,474）、两个断点仍开放**。要有结论，须在稳定环境重跑。
 
 **定位——引用前请读。** 已有更大的未评审声称：erdosproblems 论坛预印本声称 lcm 不低于 **11,486,475** 即无覆盖系；Schroeder 的 Zenodo 预印本声称 ω(L)≥9 从而 lcm ≥ 9.7×10⁹。两者均未经同行评审、据我们所知亦未经独立复核。与论坛声称的关系须说准确：它声称的门槛恰好是 11,486,475，它第一个没有证掉的候选也正是这个数——恰为我方的第一个断点。本仓库新增的是：**该门槛以下的部分现已由显式、逐条可复算的精确有理数证书坐实，并经过全量独立复核**；据我们所知，论坛预印本对其门槛以下区间的论证并不附带这种逐候选证书。本结果的定位是「经独立复核的精确有理数逐候选排除」，**不是**无条件纪录。
 
@@ -211,9 +255,13 @@ $$\operatorname{lcm} > 11{,}486{,}474.$$
 
 范围提醒：Lean 认证只到 lcm ≤ 10,000；本仓库 10000 以上的全部内容均为精确有理数证书级，非内核认证。
 
-## 并行线：单摆里程碑 3（Physlib）
+## 并行线：单摆里程碑 3 + 4（Physlib）
 
-`pendulum/` 收录为上游 Physlib 项目新写的一个文件的工作副本——`Descent.lean`，其上游路径为 `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean`——及本线进展报告（`pendulum/进展-02.md`）与一份 README 小注。**尚未向上游提交。** 它完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的**里程碑 3**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）：把四分之一周期取为自静止释放的运动首次到达 θ = 0 的时刻。具体内容（604 行、23 个声明、全 `lemma`、无 `sorry`）：角度在 $[0, \mathrm{quarterPeriod}]$ 上严格反单调、到达前角速度恒负（下落单调性），且角度的正零点集非空、其下确界即其最小元（`isLeast_quarterPeriod`）。验收：在上游 master `1c3c16e`、Lean 4.36.0 下构建通过（6669 jobs）；11 个主要声明的 `#print axioms` 恰为 [propext, Classical.choice, Quot.sound]。里程碑 4–6（积分公式、椭圆代换、组装）未做，可达性评估见进展报告。
+`pendulum/` 收录为上游 Physlib 项目新写的两个文件的工作副本——`Descent.lean` 与 `Quadrature.lean`，其上游路径为 `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` 与同目录的 `Quadrature.lean`——及本线进展报告（`pendulum/进展-02.md`、`pendulum/进展-03.md`）与一份 README 小注。**均尚未向上游提交。** 两者完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的**里程碑 3 与里程碑 4**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）。
+
+**里程碑 3**（四期）：把四分之一周期取为自静止释放的运动首次到达 θ = 0 的时刻。具体内容（604 行、23 个声明、全 `lemma`、无 `sorry`）：角度在 $[0, \mathrm{quarterPeriod}]$ 上严格反单调、到达前角速度恒负（下落单调性），且角度的正零点集非空、其下确界即其最小元（`isLeast_quarterPeriod`）。验收：在上游 master `1c3c16e`、Lean 4.36.0 下构建通过（6669 jobs）；11 个主要声明的 `#print axioms` 恰为 [propext, Classical.choice, Quot.sound]。
+
+**里程碑 4**（五期）：四分之一周期等于定积分 $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$（主结果 `quarterPeriod_eq_integral`，在 `Quadrature.lean`，580 行、14 个引理；陈述与 TODO 骨架逐字对齐）。证明要点：对能量第一积分沿下落段取平方根得角速度公式；奇异被积函数的可积性由比较估计 $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$（显式常数）证得；时间到角度的换元先在截断下降段上做——Mathlib 没有奇异端点的反常积分换元引理——再取极限。验收：模块构建通过（依赖闭包 6671 jobs），文件本身零 error、零 warning；6 个主要声明的 `#print axioms` 恰为标准三公理；无 sorry、无 `native_decide`。（验收范围与里程碑 3 先例一致：目标模块 + 依赖闭包；全量构建与 `lint_all` 未跑。）**下一步是里程碑 5**（椭圆代换到 $\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）：`进展-03.md` §4 的更新评估认为收敛性一侧已基本由里程碑 4 的可积性工作卸下、截断换元框架可复用，主要剩余风险在 Mathlib 的 `completeEllipticK` API 稀疏；里程碑 6（组装 + 全局存在性）仍是最硬一环，与里程碑 5 独立。
 
 ## 并行线：等关联族上的纯化纠缠可加性
 
@@ -243,9 +291,18 @@ $$\operatorname{lcm} > 11{,}486{,}474.$$
 - **留档尝试，非证明：** `Erdos672.erdos_672.variants.oblath`（Obláth）——定义已按上游移植并 elaborate、路线已摸清（剩余情形归约到 x⁴+z⁴=2y⁴ 与 Fermat 式无穷递降），但文件 `Batch2/Erdos672Attempt.lean` 含 `sorry`，明确不计入成果。
 - 另 3 个目标经分析未立项，理由留档；完整审计记录见 `lefttosolve-batch2/进展-L2.md`。
 
+## 练手线第五期：Kummer 判则——有限检查地基
+
+`kummer/` 是一个独立 Lean 项目（Mathlib v4.36.0），为 **Kummer 判则**——`IsRegularPrime p ↔ ∀ k ∈ Finset.Icc 2 (p - 3), Even k → ¬ (p : ℤ) ∣ (bernoulli' k).num`——打地基；该判则是 lefttosolve.com 上的开放题（陈述源出 google-deepmind/formal-conjectures，不在 Mathlib 中）。本期有意不攻判则本体：把右手边（RHS）做完，并摸清判则证明还缺什么。完整报告见 `kummer/进展-L3.md`，小注见 `kummer/README.md`。
+
+- **一条通用有限检查定理：** `kummerRHS_iff_check (p : ℕ) : KummerRHS p ↔ kummerCheck p = true` 对一切 p 成立——任何具体素数的 RHS 从此 = 这条定理 + 一次内核 `decide`，取代第一批逐个素数手写的证明。命题对齐审计（8 项）确认上游陈述与教科书判则逐项一致（其中 `Even k` 是承重假设；转述 LHS 须保留 `[Fact p.Prime]` 参数，已记录）。
+- **计算层：** 自然的 ℚ 值 Bernoulli DP 正确性已证完，却发现内核不可求值——**Lean 内核完全不能归约 `Rat.add`/`Rat.mul`**——遂改道整数对 DP（`bernoulli'_num_eq_int`），只用内核可归约的 ℤ/ℕ 运算。
+- **新增内核认证实例：** RHS 为真 **p = 41, 43, 47**（新增），连同回收的第一批范围（5–31）、边界空真 p = 2, 3、回收的 ¬RHS(37)（见证 k = 32）与新增的 **¬RHS(59)**（见证 k = 44；59 是 37 之后下一个非正则素数）。17 条头条定理的 `#print axioms` 全部恰为 [propext, Classical.choice, Quot.sound]；无 sorry、无 `native_decide`、无 `Lean.ofReduceBool`。
+- **判则本体近期不可达：** 其证明所需的三座桥在 Mathlib 中都缺——(i) h⁻ 公式（相对类数经 L(1,χ) 与广义 Bernoulli 数 B_{1,χ} 表达，两端皆无）；(ii) 把 h⁻ 整除性翻译成 Bernoulli 分子整除性的同余环节；(iii) h⁺ 侧的分圆单位指数定理（只有基础分圆单位元）。Stickelberger 与 Herbrand–Ribet 定理同样缺失。本期已把 RHS 侧完全参数化：三座桥将来有其一落地，类数侧即可接上。
+
 ## 如何复算
 
-环境：Python 3（`fractions` 为标准库）；分情形证书内的 LP 提出与可选的 SAT 互校验线另需 `z3-solver`。Lean 项目需 Lean 4.36.0 + Mathlib（先 `lake exe cache get` 再 `lake build`）。EoP 数值需 `numpy`/`scipy` 与 `mpmath`。命令清单见上文 “How to reproduce”；已记录的输出在 `covering-system/results/`（每个候选一条 JSON：证书族、精确分数 margin、结论）。
+环境：Python 3（`fractions` 为标准库）；分情形证书内的 LP 提出与可选的 SAT 互校验线另需 `z3-solver`，五期 E-CEGAR 线另需 `python-sat`（Glucose4/Glucose3）。Lean 项目需 Lean 4.36.0 + Mathlib（先 `lake exe cache get` 再 `lake build`）。EoP 数值需 `numpy`/`scipy` 与 `mpmath`。命令清单见上文 “How to reproduce”；已记录的输出在 `covering-system/results/`（每个候选一条 JSON：证书族、精确分数 margin、结论）。
 
 ## 目录说明
 

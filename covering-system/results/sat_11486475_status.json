@@ -1,0 +1,12 @@
+{
+ "N": 11486475,
+ "phase": "solving",
+ "case": "A",
+ "iterations": 4,
+ "leaves_added": 768,
+ "clauses": 584509,
+ "vars": 155279,
+ "elapsed_s": 118.1,
+ "pid": 29058,
+ "updated": "2026-11-28T05:07:48+0000"
+}
