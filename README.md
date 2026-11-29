@@ -1,14 +1,16 @@
-# Odd covering systems, cumulative release (phases 1–5): lcm > 11,486,474 by exact-rational certificates; all 23 candidates ≤ 10,000 kernel-certified in Lean
+# Lean Hunt Pilot — Lean 猎题试点 (cumulative research repository)
 
 *English first, 中文在后 (Chinese version below).*
 
 **Authors:** DG-Industry & Muse-Zarcy
 
+**Headline result (covering systems, phases 1–5): lcm > 11,486,474 by exact-rational certificates; all 23 candidates ≤ 10,000 kernel-certified in Lean.** The repository also carries the pilot's parallel lines — the Physlib Simple Pendulum period theorem (milestones 3–5, Lean kernel-certified), the Kummer-criterion finite-check foundation, and the EoP additivity study — each in its own directory below.
+
 This repository is the cumulative release of the odd covering system project (Erdős–Selfridge conjecture, Erdős problem #7: no covering system with distinct odd moduli > 1 exists). **It is the merged cumulative edition: the contents of the original phase-1 repository (`odd-covering-bound-5m`) have been merged into this repository, which is now self-contained and carries the complete materials of all five phases** — including the phase-1 `lean945` project, the `verify5m/` independent re-verification, the phase-1 certificate records and progress reports, and the first practice batch. Phase 1 excluded every candidate lcm ≤ 5,000,000 and kernel-certified the case N = 945 in Lean; phase 2 raised the seamless bound to 6,891,884 and proved that the remaining breakpoint N = 6,891,885 is a limit of the certificate framework then in use; phase 3 broke that breakpoint with a new method and completed the Lean certification of all candidates ≤ 10,000; **phase 4 pushed the computation to 2·10⁷, raised the seamless bound to 11,486,474, and isolated exactly two breakpoints that the current framework provably cannot close (details below). Phase 5 (this update) attacked the first breakpoint with a new SAT encoding — the main run was interrupted by a machine replacement and is sealed undecided, so the bound is unchanged and both breakpoints remain open — and extended the parallel lines (pendulum milestone 4; the Kummer-criterion finite-check foundation).**
 
-*Version note on the name: the repository name `odd-covering-bound-10m` dates from phase 3, when the bound stood at 10⁷; the bound has since moved to 11,486,474 and the name is kept for continuity.*
+*Version note on the name: this repository was renamed on 2026-11-29 from `odd-covering-bound-10m` (a phase-3 name, when the bound stood at 10⁷) to `lean-hunt-pilot`, after the bound moved to 11,486,474 and three further work lines joined the repository. Old links redirect automatically. The phase-1 snapshot repository `odd-covering-bound-5m` keeps its name — it is frozen at the phase-1 bound and the name is accurate for it.*
 
-The phase-4 update added two parallel lines of the same pilot programme as separate directories: `pendulum/` (the Physlib Simple Pendulum period theorem, formalised in Lean — milestone 3 in phase 4, milestone 4 added in phase 5) and `eop/` (the equal-correlation family for entanglement-of-purification additivity: numerical roadmarks, a proved reduction lemma, a precise blocker list, and a Lean formalisation of the Gram-spectrum algebra). Phase 5 adds a third directory, `kummer/` (the finite-check foundation for Kummer's criterion, from the lefttosolve practice line). These lines are independent of the covering-system result; see their sections below.
+The phase-4 update added two parallel lines of the same pilot programme as separate directories: `pendulum/` (the Physlib Simple Pendulum period theorem, formalised in Lean — milestone 3 in phase 4, milestone 4 added in phase 5, milestone 5 in phase 6) and `eop/` (the equal-correlation family for entanglement-of-purification additivity: numerical roadmarks, a proved reduction lemma, a precise blocker list, and a Lean formalisation of the Gram-spectrum algebra). Phase 5 adds a third directory, `kummer/` (the finite-check foundation for Kummer's criterion, from the lefttosolve practice line). These lines are independent of the covering-system result; see their sections below.
 
 ## Main result — and exactly what it is (and is not)
 
@@ -73,13 +75,13 @@ Acceptance evidence: after deleting `.lake/build`, a clean serial rebuild of all
 
 Scope reminder: the Lean certification reaches lcm ≤ 10,000 only. Everything above 10,000 in this repository is exact-rational certificate level, not kernel-checked.
 
-## Parallel line: Simple Pendulum milestones 3 + 4 (Physlib)
+## Parallel line: Simple Pendulum milestones 3 + 4 + 5 (Physlib)
 
-`pendulum/` contains working copies of two new files written for the upstream Physlib project — `Descent.lean` and `Quadrature.lean`, whose upstream paths are `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` and `…/Quadrature.lean` — together with their progress reports (`pendulum/进展-02.md`, `pendulum/进展-03.md`, Chinese) and a README note. **Neither has been submitted upstream.** They complete **milestones 3 and 4** of the Simple Pendulum period theorem ($T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$) in the sense of the TODO in upstream `PeriodFormula.lean`.
+`pendulum/` contains working copies of three new files written for the upstream Physlib project — `Descent.lean`, `Quadrature.lean` and `EllipticSubstitution.lean`, whose upstream paths are `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` and its siblings — together with their progress reports (`pendulum/进展-02.md`, `pendulum/进展-03.md`, `pendulum/进展-04.md`, Chinese) and a README note. **None has been submitted upstream.** They complete **milestones 3, 4 and 5** of the Simple Pendulum period theorem ($T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$) in the sense of the TODO in upstream `PeriodFormula.lean`.
 
 **Milestone 3** (phase 4): the quarter period as the first hitting time of θ = 0 for the motion released from rest. In detail (604 lines, 23 declarations, all `lemma`, no `sorry`): the angle is strictly antitone on $[0, \mathrm{quarterPeriod}]$ with negative angular velocity before arrival (descent monotonicity), and the set of positive zeros is nonempty with its infimum as its least element (`isLeast_quarterPeriod`). Acceptance: builds against upstream master `1c3c16e` under Lean 4.36.0 (6669 jobs); `#print axioms` for the 11 main declarations gives exactly [propext, Classical.choice, Quot.sound].
 
-**Milestone 4** (phase 5): the quarter period as a definite integral, $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$ (main result `quarterPeriod_eq_integral` in `Quadrature.lean`, 580 lines, 14 lemmas; statement aligned verbatim with the TODO skeleton). The proof takes the square root of the energy first integral along the descent, proves integrability of the singular integrand by the comparison estimate $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$ with an explicit constant, and performs the time-to-angle change of variables on a truncated descent first — Mathlib has no improper-integral substitution lemma for singular endpoints — before letting the truncation tend to zero. Acceptance: module build succeeds (6671 jobs in the dependency closure), the file itself with zero errors and zero warnings; `#print axioms` for the 6 main declarations gives exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no `native_decide`. (Verification scope, as for milestone 3: target module + dependency closure; full-repo build and `lint_all` not run.) **Next is milestone 5** (elliptic substitution to $\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$): the updated assessment in `进展-03.md` §4 finds the convergence side largely discharged by milestone 4's integrability work and the truncated-substitution framework reusable, with the main remaining risk in Mathlib's sparse `completeEllipticK` API; milestone 6 (assembly + global existence) remains the hardest step and is independent of milestone 5.
+**Milestone 4** (phase 5): the quarter period as a definite integral, $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$ (main result `quarterPeriod_eq_integral` in `Quadrature.lean`, 580 lines, 14 lemmas; statement aligned verbatim with the TODO skeleton). The proof takes the square root of the energy first integral along the descent, proves integrability of the singular integrand by the comparison estimate $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$ with an explicit constant, and performs the time-to-angle change of variables on a truncated descent first — Mathlib has no improper-integral substitution lemma for singular endpoints — before letting the truncation tend to zero. Acceptance: module build succeeds (6671 jobs in the dependency closure), the file itself with zero errors and zero warnings; `#print axioms` for the 6 main declarations gives exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no `native_decide`. (Verification scope, as for milestone 3: target module + dependency closure; full-repo build and `lint_all` not run.) **Milestone 5** (phase 6): the elliptic substitution $\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$ turns the integral into $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$ with $K$ = `Real.completeEllipticK` (main result in `EllipticSubstitution.lean`, 566 lines, 1 definition + 15 lemmas; the constant chain $\sqrt{\ell/(2g)}\cdot\sqrt 2 = \sqrt{\ell/g}$ was audited on paper before proving). The substitution runs on truncated intervals and closes by $b \to (\pi/2)^-$, with convergence carried by milestone 4's integrability. Acceptance: module build succeeds (6677 jobs in the dependency closure), zero errors and zero warnings; `#print axioms` for the 8 main declarations gives exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no `native_decide`. (Verification scope as before.) The formula side is now closed — $\mathrm{periodFormula} = 4 \cdot \mathrm{quarterPeriod}$ is a pure algebraic corollary; milestone 6 retains only the ODE side (periodicity assembly, reachable; global existence, the hardest step of the series).
 
 ## Parallel line: entanglement of purification on the equal-correlation family
 
@@ -168,7 +170,7 @@ Recorded outputs live in `covering-system/results/` (one JSON object per candida
 | `covering-system/lean945/` | phase-1 Lean project kernel-certifying N = 945 (`axioms.txt`; report `进展-03A.md` inside) |
 | `covering-system/lean-batch/` | Lean project certifying the 22 candidates ≠ 945 up to 10,000 (`axioms.txt`, `batch_status.md`, `gen_certs.py`) |
 | `covering-system/进展-01.md`, `进展-02.md`, `进展-03B.md`, `进展-04.md`, `进展-05.md`, `进展-06.md`, `进展-07.md` | full progress reports for phases 1–5 (Chinese; the phase-3A Lean report is `lean945/进展-03A.md`) |
-| `pendulum/` | Simple Pendulum milestones 3 + 4: `Descent.lean`, `Quadrature.lean` (working copies of the upstream-path files), README note, `进展-02.md` and `进展-03.md` reports (Chinese) |
+| `pendulum/` | Simple Pendulum milestones 3 + 4 + 5: `Descent.lean`, `Quadrature.lean`, `EllipticSubstitution.lean` (working copies of the upstream-path files), README note, `进展-02.md`, `进展-03.md` and `进展-04.md` reports (Chinese) |
 | `kummer/` | Kummer's criterion, phase 1 (finite-check foundation): standalone Lean project (`Kummer/*.lean`, `Axioms.lean` audit), README note, `进展-L3.md` report (Chinese) |
 | `eop/` | EoP equal-correlation family: `进展-03.md` report (Chinese), `scan_family.py` + `family_scan.json` (high-precision values and U(16) optimisation), `relax.py` + `relax_results.json` (relaxation (R) tightness diagnostics), `lean/` (Gram-spectrum algebra formalisation, `axioms.txt`) |
 | `lefttosolve/` | practice batch 1 Lean project (`proj/`, sources only), `选题单.md` selection audit and `进展-L.md` full report (Chinese) |
@@ -182,15 +184,17 @@ MIT (see `LICENSE`). Practice-line statements originate from google-deepmind/for
 
 ---
 
-# 奇数覆盖系 · 累计发布（一至五期）：精确有理数证书排除至 lcm > 11,486,474；≤10000 的 23 个候选全部获 Lean 内核认证
+# Lean Hunt Pilot — Lean 猎题试点（累计研究仓库）
 
 **作者：** DG-Industry 与 Muse-Zarcy
 
+**头条结果（覆盖系，一至五期）：精确有理数证书排除至 lcm > 11,486,474；≤10000 的 23 个候选全部获 Lean 内核认证。** 本仓同时收录试点项目的各条并行线——Physlib 单摆周期定理（里程碑 3–5，Lean 内核认证）、Kummer 判则有限检查地基、纯化纠缠可加性研究——各置独立目录，见下。
+
 本仓库是奇数覆盖系项目（Erdős–Selfridge 猜想，Erdős 问题 #7：不存在模互异、奇、且 >1 的覆盖系）的累计发布。**本仓为累计合并版：原第一期仓库（odd-covering-bound-5m）的内容已全部并入本仓，本仓自包含、含五期全部材料**——包括一期的 `lean945` 项目、`verify5m/` 独立复核、500 万阶段的证书记录与进展报告、练手线第一批。第一期排除了全部 lcm 候选 ≤ 5,000,000 并在 Lean 中内核认证了 N = 945 一例；第二期把无缝下界推到 6,891,884，并证明剩余断点 N = 6,891,885 是当时证书框架的上限；第三期用新方法攻克断点，并补齐 ≤10000 全部候选的 Lean 认证；**第四期把计算推进到 2·10⁷、无缝下界提高到 11,486,474，并分离出恰好两个当前框架可证关不掉的断点（见下）。第五期（本次更新）换 SAT 新编码攻坚第一个断点——主跑因机器更换中断、按未决封存，下界不变、两个断点仍开放——并推进并行线（单摆里程碑 4、Kummer 判则有限检查地基）。**
 
-*关于仓库名的一句说明：仓库名 `odd-covering-bound-10m` 是第三期时（下界在 10⁷）起的；下界现已推进到 11,486,474，名字保留沿革、不再与界字面对应。*
+*关于仓库名的一句说明：本仓已于 2026-11-29 由 `odd-covering-bound-10m`（第三期时、下界在 10⁷ 时所起）更名为 `lean-hunt-pilot`——下界已推进到 11,486,474，且仓内另增三条工作线。旧链接自动重定向。第一期快照仓 `odd-covering-bound-5m` 冻结在一期下界、其名对它准确，不更名。*
 
-第四期更新还以独立目录加入同一试点项目的两条并行线：`pendulum/`（Physlib 单摆周期定理，Lean 形式化——四期里程碑 3、五期续里程碑 4）与 `eop/`（纯化纠缠可加性的等关联族：数值路标、一条已证的约化引理、精确的卡点清单、以及 Gram 谱代数的 Lean 形式化）。第五期再加第三个目录 `kummer/`（Kummer 判则有限检查地基，出自练手线）。这些线与覆盖系主结果相互独立，各见其节。
+第四期更新还以独立目录加入同一试点项目的两条并行线：`pendulum/`（Physlib 单摆周期定理，Lean 形式化——四期里程碑 3、五期续里程碑 4、六期续里程碑 5）与 `eop/`（纯化纠缠可加性的等关联族：数值路标、一条已证的约化引理、精确的卡点清单、以及 Gram 谱代数的 Lean 形式化）。第五期再加第三个目录 `kummer/`（Kummer 判则有限检查地基，出自练手线）。这些线与覆盖系主结果相互独立，各见其节。
 
 ## 主结果——及其确切定位
 
@@ -255,13 +259,13 @@ $$\operatorname{lcm} > 11{,}486{,}474.$$
 
 范围提醒：Lean 认证只到 lcm ≤ 10,000；本仓库 10000 以上的全部内容均为精确有理数证书级，非内核认证。
 
-## 并行线：单摆里程碑 3 + 4（Physlib）
+## 并行线：单摆里程碑 3 + 4 + 5（Physlib）
 
-`pendulum/` 收录为上游 Physlib 项目新写的两个文件的工作副本——`Descent.lean` 与 `Quadrature.lean`，其上游路径为 `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` 与同目录的 `Quadrature.lean`——及本线进展报告（`pendulum/进展-02.md`、`pendulum/进展-03.md`）与一份 README 小注。**均尚未向上游提交。** 两者完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的**里程碑 3 与里程碑 4**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）。
+`pendulum/` 收录为上游 Physlib 项目新写的三个文件的工作副本——`Descent.lean`、`Quadrature.lean` 与 `EllipticSubstitution.lean`，其上游路径为 `Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` 与同目录的同名文件——及本线进展报告（`pendulum/进展-02.md`、`pendulum/进展-03.md`、`pendulum/进展-04.md`）与一份 README 小注。**均尚未向上游提交。** 三者完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的**里程碑 3、4 与 5**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）。
 
 **里程碑 3**（四期）：把四分之一周期取为自静止释放的运动首次到达 θ = 0 的时刻。具体内容（604 行、23 个声明、全 `lemma`、无 `sorry`）：角度在 $[0, \mathrm{quarterPeriod}]$ 上严格反单调、到达前角速度恒负（下落单调性），且角度的正零点集非空、其下确界即其最小元（`isLeast_quarterPeriod`）。验收：在上游 master `1c3c16e`、Lean 4.36.0 下构建通过（6669 jobs）；11 个主要声明的 `#print axioms` 恰为 [propext, Classical.choice, Quot.sound]。
 
-**里程碑 4**（五期）：四分之一周期等于定积分 $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$（主结果 `quarterPeriod_eq_integral`，在 `Quadrature.lean`，580 行、14 个引理；陈述与 TODO 骨架逐字对齐）。证明要点：对能量第一积分沿下落段取平方根得角速度公式；奇异被积函数的可积性由比较估计 $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$（显式常数）证得；时间到角度的换元先在截断下降段上做——Mathlib 没有奇异端点的反常积分换元引理——再取极限。验收：模块构建通过（依赖闭包 6671 jobs），文件本身零 error、零 warning；6 个主要声明的 `#print axioms` 恰为标准三公理；无 sorry、无 `native_decide`。（验收范围与里程碑 3 先例一致：目标模块 + 依赖闭包；全量构建与 `lint_all` 未跑。）**下一步是里程碑 5**（椭圆代换到 $\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）：`进展-03.md` §4 的更新评估认为收敛性一侧已基本由里程碑 4 的可积性工作卸下、截断换元框架可复用，主要剩余风险在 Mathlib 的 `completeEllipticK` API 稀疏；里程碑 6（组装 + 全局存在性）仍是最硬一环，与里程碑 5 独立。
+**里程碑 4**（五期）：四分之一周期等于定积分 $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/(2g)} \int_0^{\theta_0} (\cos u - \cos\theta_0)^{-1/2}\,du$（主结果 `quarterPeriod_eq_integral`，在 `Quadrature.lean`，580 行、14 个引理；陈述与 TODO 骨架逐字对齐）。证明要点：对能量第一积分沿下落段取平方根得角速度公式；奇异被积函数的可积性由比较估计 $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$（显式常数）证得；时间到角度的换元先在截断下降段上做——Mathlib 没有奇异端点的反常积分换元引理——再取极限。验收：模块构建通过（依赖闭包 6671 jobs），文件本身零 error、零 warning；6 个主要声明的 `#print axioms` 恰为标准三公理；无 sorry、无 `native_decide`。（验收范围与里程碑 3 先例一致：目标模块 + 依赖闭包；全量构建与 `lint_all` 未跑。）**里程碑 5**（六期）：椭圆代换 $\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$ 把积分化为 $\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$，$K$ 为 `Real.completeEllipticK`（主结果在 `EllipticSubstitution.lean`，566 行、1 个定义 + 15 个引理；常数链 $\sqrt{\ell/(2g)}\cdot\sqrt 2 = \sqrt{\ell/g}$ 动手前已纸面对账）。代换在截断区间上做、$b \to (\pi/2)^-$ 取极限收官，收敛性由里程碑 4 的可积性承载。验收：模块构建通过（依赖闭包 6677 jobs），零 error、零 warning；8 个主要声明的 `#print axioms` 恰为标准三公理；无 sorry、无 `native_decide`。（验收范围同前。）公式一侧至此彻底关闭——$\mathrm{periodFormula} = 4 \cdot \mathrm{quarterPeriod}$ 是纯代数推论；里程碑 6 只剩 ODE 一侧（周期性总装可达；全局存在性仍是全系列最硬一环）。
 
 ## 并行线：等关联族上的纯化纠缠可加性
 
