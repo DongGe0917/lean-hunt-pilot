@@ -1,4 +1,4 @@
-# Pendulum — Simple Pendulum period theorem, milestones 3 + 4
+# Pendulum — Simple Pendulum period theorem, milestones 3 + 4 + 5
 
 *English first, 中文在后。*
 
@@ -9,14 +9,16 @@ their paths are
 ```
 Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean
 Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Quadrature.lean
+Physlib/ClassicalMechanics/Pendulum/SimplePendulum/EllipticSubstitution.lean
 ```
 
 (`Descent` registered in `Physlib.lean` after `SimplePendulum/Basic`;
-`Quadrature` after `SimplePendulum/PeriodFormula`.) They are **work in
+`Quadrature` after `SimplePendulum/PeriodFormula`;
+`EllipticSubstitution` after `Descent`, alphabetical.) They are **work in
 progress held in this repository only — nothing has been submitted
 upstream**.
 
-They complete **milestones 3 and 4** of the Simple Pendulum period theorem
+They complete **milestones 3, 4 and 5** of the Simple Pendulum period theorem
 ($T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$) as scoped by the TODO in
 upstream `PeriodFormula.lean`.
 
@@ -53,30 +55,46 @@ exactly [propext, Classical.choice, Quot.sound]; no `sorry`, no
 module and its dependency closure; a full-repo `lake build Physlib` and
 `lint_all` were not run.)
 
-**Next: milestone 5** (elliptic substitution
-$\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$, rewriting the integral as
-$\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$). The updated blocker assessment is
-in `进展-03.md` §4: the convergence side is largely discharged already by
-milestone 4's integrability work, and the truncated-substitution framework
-is reusable; the main remaining risk is Mathlib's sparse
-`completeEllipticK` API (little beyond the definition), so the substituted
-integral must be matched to the definition of K term by term. Milestone 6
-(assembly + global existence of the motion) remains the hardest step of
-the series and is independent of milestone 5.
+**Milestone 5 — `EllipticSubstitution.lean`** (566 lines, 1 definition +
+15 lemmas; report `进展-04.md`): the elliptic substitution
+$\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$ rewrites the integral as
+
+$$\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/g}\; K(\sin^2(\theta_0/2)),$$
+
+with $K$ = `Real.completeEllipticK` and the parameter convention
+$m = \sin^2(\theta_0/2)$ matched verbatim against its definition. Constant
+chain audited on paper before proving: $\cos u - \cos\theta_0 =
+2k^2\cos^2\varphi$ and the Jacobian give $I = \sqrt 2\,K(k^2)$, and
+$\sqrt{\ell/(2g)}\cdot\sqrt 2 = \sqrt{\ell/g}$. The substituted angle is
+smooth on the whole $\varphi$ side; the substitution is performed on
+truncated intervals $[0, b]$, $b < \pi/2$, and closed by $b \to (\pi/2)^-$,
+with the convergence side carried by milestone 4's integrability result.
+Acceptance: `lake build …SimplePendulum.EllipticSubstitution` succeeds
+(6677 jobs in the dependency closure), zero errors and zero warnings;
+`#print axioms` for the 8 main declarations gives exactly [propext,
+Classical.choice, Quot.sound]; no `sorry`, no `native_decide`.
+(Verification scope as before: target module + dependency closure.)
+
+**Next: milestone 6.** The formula side is now closed:
+$\mathrm{periodFormula}\ \theta_0 = 4 \cdot \mathrm{quarterPeriod}\ \theta$
+is a pure algebraic corollary. What remains is on the ODE side: (6a)
+periodicity assembly for a given global solution (reachable; inputs —
+uniqueness, evenness, first hitting time — are all in place) and (6b)
+global existence, still the hardest step of the series (Mathlib has only
+local existence; no ready "a priori bound ⇒ global existence" lemma).
 
 ---
 
-`Descent.lean` 与 `Quadrature.lean` 是为上游
-[Physlib](https://github.com/leanprover-community/physlib) 项目新写文件的
-工作副本，其在上游中的路径为
-`Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Descent.lean` 与
-`Physlib/ClassicalMechanics/Pendulum/SimplePendulum/Quadrature.lean`
-（前者在 `Physlib.lean` 中登记于 `SimplePendulum/Basic` 之后，后者登记于
-`SimplePendulum/PeriodFormula` 之后）。**它们目前只存放在本仓库，尚未
-向上游提交。**
+`Descent.lean`、`Quadrature.lean` 与 `EllipticSubstitution.lean` 是为
+上游 [Physlib](https://github.com/leanprover-community/physlib) 项目新写
+文件的工作副本，其在上游中的路径为
+`Physlib/ClassicalMechanics/Pendulum/SimplePendulum/` 下的同名文件
+（`Descent` 登记于 `SimplePendulum/Basic` 之后、`Quadrature` 登记于
+`SimplePendulum/PeriodFormula` 之后、`EllipticSubstitution` 按字母序
+登记于 `Descent` 之后）。**它们目前只存放在本仓库，尚未向上游提交。**
 
-两者完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的
-**里程碑 3 与里程碑 4**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）。
+三者完成了单摆周期定理（$T = 4\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）的
+**里程碑 3、4 与 5**（范围按上游 `PeriodFormula.lean` 的 TODO 界定）。
 
 **里程碑 3——`Descent.lean`**（604 行、23 个声明；报告 `进展-02.md`）：
 把四分之一周期取为自静止释放的运动首次到达 θ = 0 的时刻。角度在
@@ -104,11 +122,25 @@ $\cos u - \cos\theta_0 \ge c\,(\theta_0 - u)$（显式常数）证得
 范围与里程碑 3 先例一致：目标模块及其依赖闭包；全量 `lake build
 Physlib` 与 `lint_all` 未跑。）
 
-**下一步：里程碑 5**（椭圆代换
-$\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$，把积分化为
-$\sqrt{\ell/g}\,K(\sin^2(\theta_0/2))$）。更新后的卡点评估见
-`进展-03.md` §4：收敛性一侧已基本由里程碑 4 的可积性工作卸下，
-截断换元框架可整体复用；主要剩余风险在 Mathlib 的 `completeEllipticK`
-API 稀疏（基本只有定义），代换后的积分须逐项对到 K 的定义积分上。
-里程碑 6（组装 + 运动的全局存在性）仍是全系列最硬的一环，与里程碑 5
-相互独立。
+**里程碑 5——`EllipticSubstitution.lean`**（566 行、1 个定义 + 15 个
+引理；报告 `进展-04.md`）：椭圆代换
+$\sin(\theta/2) = \sin(\theta_0/2)\sin\varphi$ 把积分化为
+
+$$\mathrm{quarterPeriod}\ \theta = \sqrt{\ell/g}\; K(\sin^2(\theta_0/2)),$$
+
+其中 $K$ 为 `Real.completeEllipticK`，参数约定 $m = \sin^2(\theta_0/2)$
+已逐字对到其定义积分。常数链动手前先纸面对账：$\cos u - \cos\theta_0
+= 2k^2\cos^2\varphi$ 与雅可比相乘得 $I = \sqrt 2\,K(k^2)$，再
+$\sqrt{\ell/(2g)}\cdot\sqrt 2 = \sqrt{\ell/g}$。代换角在 $\varphi$ 一侧
+处处光滑；代换在截断区间 $[0, b]$（$b < \pi/2$）上做、$b \to (\pi/2)^-$
+取极限收官，收敛性由里程碑 4 的可积性承载。验收：`lake build
+…SimplePendulum.EllipticSubstitution` 通过（依赖闭包 6677 jobs），零
+error、零 warning；8 个主要声明的 `#print axioms` 恰为标准三公理；无
+sorry、无 `native_decide`。（验收范围同前：目标模块 + 依赖闭包。）
+
+**下一步：里程碑 6。** 公式一侧已彻底关闭：
+$\mathrm{periodFormula}\ \theta_0 = 4 \cdot \mathrm{quarterPeriod}\
+\theta$ 是纯代数推论。剩余卡点全在 ODE 一侧：(6a) 给定全局解的周期性
+总装（输入已齐：唯一性、偶性、首次到达时间）可达；(6b) 全局存在性仍
+是最硬一环（Mathlib 只有局部存在性，无现成「先验界 ⇒ 全局存在」
+引理）。
