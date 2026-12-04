@@ -1,0 +1,2 @@
+n=3: systems=2 failures=0 color_nodes=6 time=0.00s witness=witnesses/w3.txt
+  histogram by #blocks: {0: 1, 1: 1}

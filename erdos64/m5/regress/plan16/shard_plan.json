@@ -1,0 +1,63 @@
+{
+ "n": 28,
+ "prune_mask": 15,
+ "split": 17,
+ "frontier_lines": 984,
+ "frontier_md5": "bfadf3db755a7331d2a795ce2313f446",
+ "chunk_lines": 1,
+ "total_chunks": 984,
+ "per_chunk_est_nodes": 873984,
+ "total_nodes_est": 860000000,
+ "rate_nodes_per_s_per_proc": 1500,
+ "estimates_are": "calibration extrapolations (M4f), not measurements",
+ "intervals": [
+  {
+   "interval": 0,
+   "drive_skip": 0,
+   "drive_max": 246,
+   "chunk_range": [
+    0,
+    246
+   ],
+   "est_nodes": 215000000,
+   "est_wall_h_at_rate": 39.8,
+   "script": "drive28_i0.sh"
+  },
+  {
+   "interval": 1,
+   "drive_skip": 246,
+   "drive_max": 246,
+   "chunk_range": [
+    246,
+    492
+   ],
+   "est_nodes": 215000000,
+   "est_wall_h_at_rate": 39.8,
+   "script": "drive28_i1.sh"
+  },
+  {
+   "interval": 2,
+   "drive_skip": 492,
+   "drive_max": 246,
+   "chunk_range": [
+    492,
+    738
+   ],
+   "est_nodes": 215000000,
+   "est_wall_h_at_rate": 39.8,
+   "script": "drive28_i2.sh"
+  },
+  {
+   "interval": 3,
+   "drive_skip": 738,
+   "drive_max": 246,
+   "chunk_range": [
+    738,
+    984
+   ],
+   "est_nodes": 215000000,
+   "est_wall_h_at_rate": 39.8,
+   "script": "drive28_i3.sh"
+  }
+ ]
+}

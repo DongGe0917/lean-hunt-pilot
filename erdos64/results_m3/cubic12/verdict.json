@@ -1,0 +1,10 @@
+{
+ "n": 12,
+ "verdict": "UNSAT",
+ "solver": "Glucose4",
+ "rounds": 1,
+ "added": 0,
+ "total_clauses": 28116,
+ "wall_s": 37.87162446975708,
+ "final_cnf": "final.cnf"
+}

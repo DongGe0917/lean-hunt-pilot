@@ -1,0 +1,2 @@
+n=5: systems=32 failures=0 color_nodes=243 time=0.00s witness=witnesses/w5.txt
+  histogram by #blocks: {0: 1, 1: 16, 2: 15}

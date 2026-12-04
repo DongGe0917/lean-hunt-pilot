@@ -1,0 +1,274 @@
+[
+ {
+  "stream": "cubic12.g6",
+  "total": 85,
+  "cubic": true,
+  "graph6_roundtrip_ok": true,
+  "standalone_kills": {
+   "F1_deg3_fraction": 0,
+   "F2_edge_bound": 0,
+   "F4_thm25_cubic": 4,
+   "F5_lemma21": 12,
+   "F3_2edge_conn(reference)": 4
+  },
+  "sequential": [
+   {
+    "filter": "F1_deg3_fraction",
+    "in": 85,
+    "out": 85,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 3.3
+   },
+   {
+    "filter": "F2_edge_bound",
+    "in": 85,
+    "out": 85,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 3.1
+   },
+   {
+    "filter": "F4_thm25_cubic",
+    "in": 85,
+    "out": 81,
+    "killed": 4,
+    "seconds": 0.012,
+    "us_per_graph_in": 145.8
+   },
+   {
+    "filter": "F5_lemma21",
+    "in": 81,
+    "out": 73,
+    "killed": 8,
+    "seconds": 0.017,
+    "us_per_graph_in": 206.6
+   }
+  ],
+  "survivors": 73,
+  "ce_in_survivors_eg64": 0,
+  "check_survivors_s": 0.001,
+  "ce_in_stream_eg64": 0,
+  "check_stream_s": 0.001,
+  "verdicts_agree": true,
+  "gcheck_survivors_s": 0.002,
+  "gcheck_exit": 0,
+  "gcheck_tail": "DONE checked 73 graphs, 0.0s, 961614 graphs/s, no counterexample"
+ },
+ {
+  "stream": "cubic14.g6",
+  "total": 509,
+  "cubic": true,
+  "graph6_roundtrip_ok": true,
+  "standalone_kills": {
+   "F1_deg3_fraction": 0,
+   "F2_edge_bound": 0,
+   "F4_thm25_cubic": 19,
+   "F5_lemma21": 60,
+   "F3_2edge_conn(reference)": 29
+  },
+  "sequential": [
+   {
+    "filter": "F1_deg3_fraction",
+    "in": 509,
+    "out": 509,
+    "killed": 0,
+    "seconds": 0.003,
+    "us_per_graph_in": 5.0
+   },
+   {
+    "filter": "F2_edge_bound",
+    "in": 509,
+    "out": 509,
+    "killed": 0,
+    "seconds": 0.002,
+    "us_per_graph_in": 4.3
+   },
+   {
+    "filter": "F4_thm25_cubic",
+    "in": 509,
+    "out": 490,
+    "killed": 19,
+    "seconds": 0.108,
+    "us_per_graph_in": 212.2
+   },
+   {
+    "filter": "F5_lemma21",
+    "in": 490,
+    "out": 449,
+    "killed": 41,
+    "seconds": 0.158,
+    "us_per_graph_in": 322.4
+   }
+  ],
+  "survivors": 449,
+  "ce_in_survivors_eg64": 0,
+  "check_survivors_s": 0.005,
+  "ce_in_stream_eg64": 0,
+  "check_stream_s": 0.005,
+  "verdicts_agree": true,
+  "gcheck_survivors_s": 0.002,
+  "gcheck_exit": 0,
+  "gcheck_tail": "DONE checked 449 graphs, 0.0s, 1159485 graphs/s, no counterexample"
+ },
+ {
+  "stream": "cubic16.g6",
+  "total": 4060,
+  "cubic": true,
+  "graph6_roundtrip_ok": true,
+  "standalone_kills": {
+   "F1_deg3_fraction": 0,
+   "F2_edge_bound": 0,
+   "F4_thm25_cubic": 186,
+   "F5_lemma21": 378,
+   "F3_2edge_conn(reference)": 186
+  },
+  "sequential": [
+   {
+    "filter": "F1_deg3_fraction",
+    "in": 4060,
+    "out": 4060,
+    "killed": 0,
+    "seconds": 0.016,
+    "us_per_graph_in": 4.0
+   },
+   {
+    "filter": "F2_edge_bound",
+    "in": 4060,
+    "out": 4060,
+    "killed": 0,
+    "seconds": 0.015,
+    "us_per_graph_in": 3.8
+   },
+   {
+    "filter": "F4_thm25_cubic",
+    "in": 4060,
+    "out": 3874,
+    "killed": 186,
+    "seconds": 1.084,
+    "us_per_graph_in": 266.9
+   },
+   {
+    "filter": "F5_lemma21",
+    "in": 3874,
+    "out": 3682,
+    "killed": 192,
+    "seconds": 1.202,
+    "us_per_graph_in": 310.2
+   }
+  ],
+  "survivors": 3682,
+  "ce_in_survivors_eg64": 0,
+  "check_survivors_s": 0.046,
+  "ce_in_stream_eg64": 0,
+  "check_stream_s": 0.049,
+  "verdicts_agree": true,
+  "gcheck_survivors_s": 0.004,
+  "gcheck_exit": 0,
+  "gcheck_tail": "DONE checked 3682 graphs, 0.0s, 1818260 graphs/s, no counterexample"
+ },
+ {
+  "stream": "gen9s.g6",
+  "total": 1720,
+  "cubic": false,
+  "graph6_roundtrip_ok": true,
+  "standalone_kills": {
+   "F1_deg3_fraction": 1714,
+   "F2_edge_bound": 1684,
+   "F3_2edge_conn": 0,
+   "F5_lemma21": 1
+  },
+  "sequential": [
+   {
+    "filter": "F1_deg3_fraction",
+    "in": 1720,
+    "out": 6,
+    "killed": 1714,
+    "seconds": 0.004,
+    "us_per_graph_in": 2.2
+   },
+   {
+    "filter": "F2_edge_bound",
+    "in": 6,
+    "out": 6,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 3.6
+   },
+   {
+    "filter": "F3_2edge_conn",
+    "in": 6,
+    "out": 6,
+    "killed": 0,
+    "seconds": 0.001,
+    "us_per_graph_in": 143.2
+   },
+   {
+    "filter": "F5_lemma21",
+    "in": 6,
+    "out": 6,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 65.3
+   }
+  ],
+  "survivors": 6,
+  "ce_in_survivors_eg64": 0,
+  "check_survivors_s": 0.0,
+  "ce_in_stream_eg64": 0,
+  "check_stream_s": 0.009,
+  "verdicts_agree": true
+ },
+ {
+  "stream": "gen10s.g6",
+  "total": 2603,
+  "cubic": false,
+  "graph6_roundtrip_ok": true,
+  "standalone_kills": {
+   "F1_deg3_fraction": 2599,
+   "F2_edge_bound": 2593,
+   "F3_2edge_conn": 1,
+   "F5_lemma21": 2
+  },
+  "sequential": [
+   {
+    "filter": "F1_deg3_fraction",
+    "in": 2603,
+    "out": 4,
+    "killed": 2599,
+    "seconds": 0.006,
+    "us_per_graph_in": 2.4
+   },
+   {
+    "filter": "F2_edge_bound",
+    "in": 4,
+    "out": 1,
+    "killed": 3,
+    "seconds": 0.0,
+    "us_per_graph_in": 4.0
+   },
+   {
+    "filter": "F3_2edge_conn",
+    "in": 1,
+    "out": 1,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 212.4
+   },
+   {
+    "filter": "F5_lemma21",
+    "in": 1,
+    "out": 1,
+    "killed": 0,
+    "seconds": 0.0,
+    "us_per_graph_in": 88.6
+   }
+  ],
+  "survivors": 1,
+  "ce_in_survivors_eg64": 0,
+  "check_survivors_s": 0.0,
+  "ce_in_stream_eg64": 0,
+  "check_stream_s": 0.014,
+  "verdicts_agree": true
+ }
+]

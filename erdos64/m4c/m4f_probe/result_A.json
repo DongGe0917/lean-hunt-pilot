@@ -1,0 +1,13 @@
+{
+ "added": 15131,
+ "fsync_calls": 332,
+ "res_wall_s": 13.204,
+ "residual_s": 2.036,
+ "rounds": 167,
+ "t_enum": 1.974,
+ "t_fsync": 8.387,
+ "t_solve": 0.812,
+ "variant": "A",
+ "verdict": "UNSAT",
+ "wall_s": 13.209
+}

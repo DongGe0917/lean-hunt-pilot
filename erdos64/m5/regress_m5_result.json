@@ -1,0 +1,53 @@
+{
+ "all_pass": true,
+ "results": {
+  "R1_frontier_md5_n12": {
+   "pass": true,
+   "detail": "a951bd929e7afb082d04be88be24d141"
+  },
+  "R1_frontier_md5_n14": {
+   "pass": true,
+   "detail": "6a300dd07fbdd4e24d856b145fa5df89"
+  },
+  "R1_frontier_md5_n16": {
+   "pass": true,
+   "detail": "bfadf3db755a7331d2a795ce2313f446"
+  },
+  "R2_plan_shards": {
+   "pass": true,
+   "detail": "chunks=984 intervals=4"
+  },
+  "R3_decode_petersen": {
+   "pass": true,
+   "detail": "n=10 edges=15 cubic"
+  },
+  "R3_petersen_no_C4": {
+   "pass": true,
+   "detail": "girth 5"
+  },
+  "R3_K4_forbidden": {
+   "pass": true,
+   "detail": "HAS-FORBIDDEN-CYCLE [4]"
+  },
+  "R3_C8_cyclelens": {
+   "pass": true,
+   "detail": "C8 adjacency: 8-cycle yes, 4-cycle no"
+  },
+  "R3_g6_roundtrip_C8": {
+   "pass": true,
+   "detail": "encode->decode identity"
+  },
+  "R3_C8_notcubic": {
+   "pass": true,
+   "detail": "NOT-CUBIC degrees=[2, 2, 2, 2, 2, 2, 2, 2]"
+  },
+  "R3_real_leaf22_decode": {
+   "pass": true,
+   "detail": "n=22 cubic"
+  },
+  "R4_live_pruned26_audit": {
+   "pass": true,
+   "detail": "ledger caliber: leaves sum over chunk JSONs = 0 | file caliber:   leaf graphs on disk         = 0 | calibers agree: True | no leaves: audit clean"
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "added": 0,
+ "base_clauses": 28116,
+ "c8_cut_vars": 660,
+ "c8_path_clauses": 23760,
+ "elapsed_s": 37.87162446975708,
+ "encoding": "compact-c8-menger + cegar16/32",
+ "enum_s": 0.0,
+ "forbid": [
+  4,
+  8
+ ],
+ "n": 12,
+ "pid": 6894,
+ "preset_c4": 1485,
+ "restarts": 0,
+ "rounds": 1,
+ "solve_s": 37.825464725494385,
+ "solver": "Glucose4",
+ "started": "2026-11-30T16:11:11+0000",
+ "state": "UNSAT",
+ "top_var": 1896,
+ "updated": 1796055109.1949608
+}

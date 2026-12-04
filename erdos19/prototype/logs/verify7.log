@@ -1,0 +1,4 @@
+legality: 8390 records checked, 0 NONE, all legal (0.4s)
+pair-driven enumeration: 8390 families (0.3s)
+completeness: witness family set == independent enumeration set
+VERIFY OK

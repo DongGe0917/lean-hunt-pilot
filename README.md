@@ -65,3 +65,18 @@ MIT (see the cumulative repository's `LICENSE`). Problem statements originate fr
 ## 许可
 
 MIT（见累计仓 `LICENSE`）。题面源自 lefttosolve.com / google-deepmind/formal-conjectures；本项目证明为原创。
+
+## Update 10 — `erdos64/`（Erdős #64，Erdős–Gyárfás 猜想）
+
+- 典范扩张生成器 + 三层剪枝全量枚举：24 阶（17,688,526 节点）与 26 阶（122,266,139 节点）均以存活叶 0 闭合，枚举级证据。
+- 定位：DD2026 文献已声称一般图 ≤40，本结果是独立全量枚举复核，不冒充前沿推进。
+- 包内含全部代码、进展-01…11、每阶 totals/frontier 汇总与 `LEDGER-MANIFEST.md`；原始 chunk/叶数据留本地，仅在 manifest 中记数。
+- 22 阶对账进行中（159/174 块）；28 阶未开跑。
+- Canonical-expansion generator with 3-layer pruning, full enumeration: order 24 (17,688,526 nodes) and order 26 (122,266,139 nodes) both closed with 0 surviving leaves — enumeration-grade evidence. DD2026 already claims the general case up to order 40, so these closures are an independent full-enumeration reproduction, not a frontier claim. The package holds all code, reports 进展-01…11, per-order totals/frontier summaries and `LEDGER-MANIFEST.md`; raw chunk/leaf data stays local. Order 22 reconciliation is in progress (159/174 blocks); order 28 not launched.
+
+## Update 10 — `erdos19/`（Erdős #19，Erdős–Faber–Lovász 猜想）
+
+- n=9（50,166,354 个系统）与 n=10（13,480,967,630 个系统）均以 failures=0 完工，见证级独立复现（Hindman 已证 n≤10，非新前沿）。
+- 包内含枚举/验证代码、SMS 管线自有代码、进展-01…06 与收官汇总；n≤7 见证随包，n=8 见证本体与 (13,55) stageA 产物留本地（见 `WITNESS-MANIFEST.md`）。
+- (13,55) SMS 校准跑进行中，无结论。
+- n=9 (50,166,354 systems) and n=10 (13,480,967,630 systems) both completed with failures=0 — witness-grade independent reproduction (Hindman already proved n≤10; not a new frontier). The package holds enumeration/verification code, own SMS-pipeline code, reports 进展-01…06 and closing summaries; n≤7 witnesses are included, while the n=8 witness body and the (13,55) stageA products stay local (see `WITNESS-MANIFEST.md`). The (13,55) SMS calibration run is in progress; no conclusion yet.

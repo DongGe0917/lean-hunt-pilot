@@ -1,0 +1,15 @@
+verify start 2026-11-30T14:38:45+00:00
+verify3 done 2026-11-30T14:40:15+00:00
+verify0 done 2026-11-30T14:40:21+00:00
+verify1 done 2026-11-30T14:40:46+00:00
+verify2 done 2026-11-30T14:40:57+00:00
+verify5 done 2026-11-30T14:42:16+00:00
+verify7 done 2026-11-30T14:42:18+00:00
+verify6 done 2026-11-30T14:42:19+00:00
+verify4 done 2026-11-30T14:42:26+00:00
+legality all done 2026-11-30T14:42:26+00:00
+COMPLETENESS_MATCH
+  50166354 run9/families_pair_sorted.txt
+  50166354 run9/families_witness_sorted.txt
+ 100332708 total
+VERIFY_DRIVER_DONE 2026-11-30T14:45:29+00:00

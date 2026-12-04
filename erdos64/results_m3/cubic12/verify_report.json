@@ -1,0 +1,11 @@
+{
+ "out": "results_m3/cubic12",
+ "cnf_vars": 1896,
+ "cnf_clauses": 28116,
+ "glucose3_verdict": "UNSAT",
+ "glucose3_solve_s": 26.74064612388611,
+ "base_match": true,
+ "journal_bad_clauses": 0,
+ "journal_len_hist": {},
+ "verdict": "PASS"
+}

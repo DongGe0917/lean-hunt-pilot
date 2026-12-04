@@ -1,0 +1,17 @@
+{
+ "nodes": 3451281,
+ "leaves": 41301,
+ "children_tested": 78390396,
+ "children_accepted": 3809800,
+ "pruned_l1": 358520,
+ "pruned_l2": 0,
+ "pruned_l3": 0,
+ "pruned_f5": 0,
+ "dups_found": 0,
+ "fallback_calls": 0,
+ "wall_s": 1598.17,
+ "n": 18,
+ "prune_mask": 1,
+ "tag": "l1_18e",
+ "frontier_nodes": 19430
+}
