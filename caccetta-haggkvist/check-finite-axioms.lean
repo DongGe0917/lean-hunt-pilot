@@ -1,0 +1,12 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms exists_cycle_of_girth_le
+#print axioms card_ge_five_of_four_le_outDegree
+#print axioms girth_le_four_of_card_le_twelve
+#print axioms girth_le_six_of_card_le_twenty
+#print axioms hasCycleOfLength_two_of_adj
+#print axioms sphere_two_card_ge_four_of_girth_ge_five
+#print axioms cycle_le_four_of_card_le_fourteen
+#print axioms two_cycle_of_card_le_eight

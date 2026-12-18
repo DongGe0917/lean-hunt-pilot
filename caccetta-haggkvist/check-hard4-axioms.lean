@@ -1,0 +1,10 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms exists_rev_ball_two_ge_nine_of_exists_ge_nine
+#print axioms false_of_ball_inter_three
+#print axioms facts_of_regular_counterexample
+#print axioms exists_regular_girth_ge_four
+#print axioms cycle_le_three_of_card_le_eleven
+#print axioms false_of_exists_sphere_two_ge_four

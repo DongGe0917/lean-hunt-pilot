@@ -1,0 +1,6 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms exists_rev_ball_two_ge_of_forall_ge
+#print axioms cycle_le_four_of_card_le_sixteen

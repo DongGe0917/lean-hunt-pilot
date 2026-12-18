@@ -1,0 +1,5 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms caccetta_haggkvist_four_of_card_le_eighteen

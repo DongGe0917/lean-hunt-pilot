@@ -1,82 +1,110 @@
-# Lean Hunt Pilot — Update 9: the Lonely Runner line (k = 3 closed; k = 4, k = 5 campaigns)
+# Lean Hunt Pilot — Update 11: project wrap-up (all lines stopped 2026-12-17)
 
 *English first, 中文在后 (Chinese version below).*
 
 **Authors:** DG-Industry & Muse-Zarcy
 
-**This update adds one new directory, `lonely-runner/`**: the complete Lean 4 formalisation campaign against step **R1.H2** of the Lonely Runner problem as listed on lefttosolve.com (integer speeds, gcd 1, $3 \le k \le 7$ moving runners plus one stationary runner, threshold $1/(k+1)$). The mother reduction R1 was accepted on-platform in 2026-11 by others (PR #4166); this project attacks the descendant step H2 case by case in $k$. Statements were read from the public problem pages only; **nothing has been registered, submitted, or uploaded anywhere by this project** — this package is a local release snapshot, prepared for a future repository push that has not happened yet.
+**Status: STOPPED.** On 2026-12-17 the project owner decided to stop all six
+lines (machines and watchdogs off) ahead of final exams. This update archives
+everything produced since Update 10 (2026-12-04) and records the exact state
+of each line at stop time. Nothing was deleted; raw solver output and large
+artifacts stay on local disk (noted per line below) and the work can be
+resumed after exams.
 
-**Headline results (all Lean kernel-certified, `#print axioms` = exactly [propext, Classical.choice, Quot.sound] except for the two baseline statement placeholders noted in `lonely-runner/README.md`):**
+## State of each line at stop time (2026-12-17)
 
-- **k = 3: H2_3 is proved unconditionally** (milestone 6, file `F17.lean`). This is a complete, kernel-checked proof of the k = 3 case of step H2.
-- **k = 4: conditional main theorem v14** (`K4V14.lean`) with branches (ii), (iii), (iv) fully closed inside it, plus a large body of unconditional machinery (closed forms, fibre machines, section/descent machines). The remaining content is isolated into verbatim-named residuals (the K4-1g family, `K4_2b_R2`, `K4-1c`, and the endgame disjunct D9 explained in the sub-README) — v14's residual hypothesis is *provably not dischargeable by classification alone*, a structural fact established in milestone 34 and stated plainly in the sub-README.
-- **k = 5: the disjoint layer is mostly closed and the overlap layer is mapped and partially closed** — the W = 6 modal class (88% of disjoint failures) is discharged, families T′ and D′ are closed outright, N′ is vacuous in the assembly calibre, S′ is reduced to a single named link (`K5FiberOverlapS`); in the overlap layer, branch B1 and the W ≤ 12 layers of B2/B3/B4 are closed, the scaling/periodicity lemma family and the balanced-descent machine are formalised, and the remaining residuals are named verbatim.
+- **Covering system (SAT):** two breakpoints 11,486,475 and 12,837,825 still
+  unsolved, no conclusion. Main run reached round 48, second run round 19,
+  45 OOM kills total. No claim is made. (Code and status: `covering-system-sat`
+  repository.)
+- **Erdős #64:** order 24 and order 26 closed at enumeration grade (26:
+  9,217/9,217 blocks, 0 leaves — independent enumeration, not a claim on the
+  cubic frontier at 48). Order 22 stuck at 164/174 blocks; the last 10 blocks
+  (117–126) never completed on the local VM. Shepherd reports
+  `erdos64/进展-12.md` … `进展-81.md` are archived in this update.
+- **Lonely Runner:** unchanged since Update 9 (k = 3 closed unconditionally;
+  k = 4 conditional v14; k = 5 partially closed, stopped at the overlap wall).
+- **Erdős #19:** n = 9 witness-grade closed; n = 10 witness-grade independent
+  reproduction (not a new frontier). The (13,55) stageA run finished cleanly
+  on 2026-12-11 (0 solutions, UNSAT; ~224.4 h wall, ~21.06 GB of artifacts):
+  graded as an independent reproduction of an already-solved KPS bucket, a
+  pipeline calibration, **not** a new frontier result. stageB conversion was
+  prepared but never started; whether the tail of the proof files is complete
+  can only be judged by the stageB gate, so no completeness claim is made.
+  The 21 GB artifacts are **not** in this repository; they remain on the
+  (full) box disk and local records.
+- **Erdős #1 (distinct subset sums):** paused 2026-12-10. f(10) = 309 witness
+  side established; full exclusion 0/202 shards. Calibration chain and witness
+  set retained. (See `erdos1-distinct-subset-sums` repository, 进展-02.)
+- **Caccetta–Häggkvist formalisation (new since Update 10):** Lean 4
+  formalisation of CH(4)/CH(5) following Shen 2000's reduction
+  (n ≤ 2r² − 3r). Theorem 8.5 (k ≤ 4) is fully closed as an
+  assumption-free theorem; Corollary 8.6 (k ≤ 4, acyclicity hypothesis added)
+  and the large-order case of Theorem 8.1 (n ≥ 2k² − 3k + 1) are proved.
+  Remaining: CH(4) finite cases n ∈ {19, 20}, and CH(5) corner g = 9, n = 33.
+  Sources are in `caccetta-haggkvist/` in this update. This is a
+  formalisation of known results (Hoàng–Reed 1987), not a new proof of the
+  conjecture for r ≥ 6, which remains open.
 
-One methodological fact is worth stating up front: **hypothesis (ii) of H2 (the adjacent-speed ratio bound) has never been used in any proof in this project, from milestone 1 through milestone 53.** Every closure above holds without it.
+## Evidence grading (unchanged)
 
-Full details, the exact grading of every result, the verbatim residual list, and build/verification instructions are in **`lonely-runner/README.md`**. The per-file inventory is in **`MANIFEST.md`**. The 53 milestone reports (Chinese) are in `lonely-runner/reports/`.
-
-## Repository layout (this update)
-
-| Path | Contents |
-|---|---|
-| `lonely-runner/LonelyRunner/` | the Lean library: 118 modules (statement layer, k = 3 line, k = 4 line v2–v14, k = 5 line through milestone 53) |
-| `lonely-runner/LonelyRunner.lean`, `lakefile.lean`, `lean-toolchain`, `lake-manifest.json` | project root module and build configuration (Lean 4.36.0, Mathlib v4.36.0) |
-| `lonely-runner/AxiomsCheck.lean`, `SpotCheck.lean`, `axioms.txt` | axiom-acceptance file (934 `#print axioms` entries at milestone 53), spot checks, archived axiom output |
-| `lonely-runner/reports/进展-01.md` … `进展-53.md` | the 53 milestone reports (Chinese), the full audit trail |
-| `lonely-runner/README.md` | detailed bilingual account: results grading, verbatim residuals, reproduction |
-| `lonely-runner/BUILD-CHECK.md` | the packaging-time verification record for this snapshot (md5 reconciliation + in-package build) |
-| `MANIFEST.md` | per-file inventory with sources and one-line descriptions; kernel-`decide` check blocks are marked 【核查块】 |
+Witness-grade / enumeration-grade independent reproductions are labelled as
+such and never presented as new frontiers. Lean results are kernel-checked
+with `#print axioms` restricted to the standard three axioms unless a file
+says otherwise.
 
 ## License
 
-MIT (see the cumulative repository's `LICENSE`). Problem statements originate from lefttosolve.com / google-deepmind/formal-conjectures; the proofs here are original to this project.
+MIT (see `LICENSE`). Problem statements originate from public sources
+(lefttosolve.com / google-deepmind/formal-conjectures and the cited papers);
+the proofs and code here are original to this project.
 
 ---
 
-# Lean 猎题试点 · 更新 9：孤独跑者线（k=3 关闭；k=4、k=5 战役）
+# Lean 猎题试点 · 更新 11：项目收尾（2026-12-17 六线全停）
 
 **作者：** DG-Industry 与 Muse-Zarcy
 
-**本次更新新增一个目录 `lonely-runner/`**：针对 lefttosolve.com 上孤独跑者问题约化步 **R1.H2**（整数速度、整体 gcd 为 1、$3 \le k \le 7$ 名运动跑者加 1 名静止跑者、阈值 $1/(k+1)$）的完整 Lean 4 形式化战役。母约化 R1 已于 2026-11 由他人在平台接受（PR #4166）；本项目逐 k 攻其后代步 H2。题面只读公开问题页；**本项目未在任何地方注册、提交或上传过任何东西**——本包是本地发仓快照，为尚未发生的仓库推送备料。
+**状态：已全停。** 2026-12-17 项目所有者决定在期末前停掉全部六条线
+（机器与看护都停）。本次更新归档 Update 10（2026-12-04）之后产生的全部
+成果，并记录停机时每条线的确切状态。所有数据未删；原始求解产物与大文件
+留在本地磁盘（逐线注明），期末后可捡起续跑。
 
-**头条结果（全部经 Lean 内核认证，`#print axioms` 恰为标准三公理 [propext, Classical.choice, Quot.sound]，子 README 注明的两处基线陈述占位除外）：**
+## 停机时各线状态（2026-12-17）
 
-- **k = 3：H2_3 无条件证明**（里程碑 6，文件 `F17.lean`）。这是 H2 步 k=3 情形的完整内核认证证明。
-- **k = 4：条件主定理 v14**（`K4V14.lean`），分支 (ii)、(iii)、(iv) 已在其内整体关闭，另有大量无条件机器（基数闭式、纤维机器、截面/下降机器）。剩余内容被分离为逐字命名的残差（K4-1g 家族、`K4_2b_R2`、`K4-1c`，以及子 README 解释的终局析取支 D9）——v14 的残差假设*已被证明不能仅靠分类关闭*，这是里程碑 34 确立的结构事实，子 README 中如实写明。
-- **k = 5：不交层大半关闭、交叠层已测绘并部分关闭**——W=6 模态类（占不交失败 88%）已放电，T′、D′ 两族直接关闭，N′ 在装配口径下为空，S′ 约化到唯一具名一环 `K5FiberOverlapS`；交叠层中 B1 分支与 B2/B3/B4 的 W ≤ 12 层已关闭，图样周期/缩放引理族与平衡下降机器已形式化，其余残差逐字具名。
+- **覆盖系（SAT）**：两断点 11,486,475 与 12,837,825 仍无结论。主跑第
+  48 轮、第二跑第 19 轮，OOM 累计 45 次。不作任何结论声明。（代码与
+  状态见 `covering-system-sat` 仓库。）
+- **Erdős #64**：24 阶、26 阶枚举级闭合（26 阶 9,217/9,217 块、叶 0；
+  独立枚举口径，不冒充三次前沿 48）。22 阶卡在 164/174 块，最后 10 块
+  （117–126）在本地 VM 上始终未跑完。巡检报告 `erdos64/进展-12.md` …
+  `进展-81.md` 随本次更新归档。
+- **孤独跑者**：与 Update 9 一致（k=3 无条件关闭；k=4 条件主定理 v14；
+  k=5 部分关闭，暂止于交叠层墙）。
+- **Erdős #19**：n=9 见证级闭合；n=10 见证级独立复现（非新前沿）。
+  (13,55) stageA 已于 2026-12-11 干净完工（0 解 UNSAT；墙钟约 224.4
+  小时、产物约 21.06 GB）：定级为 KPS 已解桶的独立复现、管线校准，
+  **不是**新前沿结论。stageB 转换已备好但未接棒；末段证明文件是否完整
+  须以 stageB 过门裁决，故不宣布证书完整。21 GB 产物**不进本仓库**，
+  留在已满的 box 磁盘与本地记录中。
+- **Erdős #1（相异子集和）**：2026-12-10 已暂停。f(10)=309 见证侧坐实；
+  全量排除 0/202 片。校准链与见证集在盘保留。（见
+  `erdos1-distinct-subset-sums` 仓库进展-02。）
+- **Caccetta–Häggkvist 形式化（Update 10 后新增）**：按 Shen 2000 归约
+  （n ≤ 2r² − 3r）形式化 CH(4)/CH(5)。Theorem 8.5（k≤4）已完全闭合为
+  无假设定理；Corollary 8.6（k≤4，补无环假设）与 Theorem 8.1 大阶版
+  （n ≥ 2k² − 3k + 1）已证。剩余：CH(4) 有限情形 n∈{19,20}，CH(5)
+  只剩 g=9、n=33 一个角落。源码在本次更新的 `caccetta-haggkvist/`。
+  这是对已知结果（Hoàng–Reed 1987）的形式化，不是 r≥6 猜想的新证明，
+  该情形至今开放。
 
-一条方法论事实先行声明：**H2 的假设 (ii)（相邻速度比界）自里程碑 1 至 53 从未在任何证明中被使用。** 上述全部关闭均不依赖它。
+## 证据等级（不变）
 
-完整细节、每项成果的精确分级、残差逐字清单与构建/验收说明见 **`lonely-runner/README.md`**；逐文件清单见 **`MANIFEST.md`**；53 期里程碑报告（中文）在 `lonely-runner/reports/`。
-
-## 本次更新的仓库布局
-
-| 路径 | 内容 |
-|---|---|
-| `lonely-runner/LonelyRunner/` | Lean 库：118 个模块（陈述层、k=3 线、k=4 线 v2–v14、k=5 线至里程碑 53） |
-| `lonely-runner/LonelyRunner.lean`、`lakefile.lean`、`lean-toolchain`、`lake-manifest.json` | 工程根模块与构建配置（Lean 4.36.0、Mathlib v4.36.0） |
-| `lonely-runner/AxiomsCheck.lean`、`SpotCheck.lean`、`axioms.txt` | 公理验收文件（里程碑 53 时点 934 条 `#print axioms` 登记）、抽查、公理输出存档 |
-| `lonely-runner/reports/进展-01.md` … `进展-53.md` | 53 期里程碑报告（中文），完整审计链 |
-| `lonely-runner/README.md` | 详细双语说明：成果分级、残差逐字清单、复现方法 |
-| `lonely-runner/BUILD-CHECK.md` | 本快照的打包期校验记录（md5 对账 + 包内构建） |
-| `MANIFEST.md` | 逐文件清单（来源 + 一行说明）；内核 `decide` 核查块标有【核查块】|
+见证级/枚举级独立复现如实标注，绝不冒充新前沿。Lean 成果经内核核查，
+`#print axioms` 限于标准三公理，文件另有注明者除外。
 
 ## 许可
 
-MIT（见累计仓 `LICENSE`）。题面源自 lefttosolve.com / google-deepmind/formal-conjectures；本项目证明为原创。
-
-## Update 10 — `erdos64/`（Erdős #64，Erdős–Gyárfás 猜想）
-
-- 典范扩张生成器 + 三层剪枝全量枚举：24 阶（17,688,526 节点）与 26 阶（122,266,139 节点）均以存活叶 0 闭合，枚举级证据。
-- 定位：DD2026 文献已声称一般图 ≤40，本结果是独立全量枚举复核，不冒充前沿推进。
-- 包内含全部代码、进展-01…11、每阶 totals/frontier 汇总与 `LEDGER-MANIFEST.md`；原始 chunk/叶数据留本地，仅在 manifest 中记数。
-- 22 阶对账进行中（159/174 块）；28 阶未开跑。
-- Canonical-expansion generator with 3-layer pruning, full enumeration: order 24 (17,688,526 nodes) and order 26 (122,266,139 nodes) both closed with 0 surviving leaves — enumeration-grade evidence. DD2026 already claims the general case up to order 40, so these closures are an independent full-enumeration reproduction, not a frontier claim. The package holds all code, reports 进展-01…11, per-order totals/frontier summaries and `LEDGER-MANIFEST.md`; raw chunk/leaf data stays local. Order 22 reconciliation is in progress (159/174 blocks); order 28 not launched.
-
-## Update 10 — `erdos19/`（Erdős #19，Erdős–Faber–Lovász 猜想）
-
-- n=9（50,166,354 个系统）与 n=10（13,480,967,630 个系统）均以 failures=0 完工，见证级独立复现（Hindman 已证 n≤10，非新前沿）。
-- 包内含枚举/验证代码、SMS 管线自有代码、进展-01…06 与收官汇总；n≤7 见证随包，n=8 见证本体与 (13,55) stageA 产物留本地（见 `WITNESS-MANIFEST.md`）。
-- (13,55) SMS 校准跑进行中，无结论。
-- n=9 (50,166,354 systems) and n=10 (13,480,967,630 systems) both completed with failures=0 — witness-grade independent reproduction (Hindman already proved n≤10; not a new frontier). The package holds enumeration/verification code, own SMS-pipeline code, reports 进展-01…06 and closing summaries; n≤7 witnesses are included, while the n=8 witness body and the (13,55) stageA products stay local (see `WITNESS-MANIFEST.md`). The (13,55) SMS calibration run is in progress; no conclusion yet.
+MIT（见 `LICENSE`）。题面源自公开来源（lefttosolve.com /
+google-deepmind/formal-conjectures 及所引论文）；此处证明与代码为本项目
+原创。

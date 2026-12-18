@@ -1,0 +1,14 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms sphere_one_eq_filter
+#print axioms adj_of_mem_sphere_one
+#print axioms outNeighbors_of_sphere_one_subset
+#print axioms exists_outNeighbor_in_sphere_one
+#print axioms exists_four_cycle_in_sphere_one
+#print axioms sphere_one_to_sphere_two_full
+#print axioms exists_sink_in_sphere_two
+#print axioms sink_outNeighbors_eq_inNeighbors
+#print axioms false_of_forall_sphere_two_eq_three
+#print axioms cycle_le_three_of_card_le_twelve

@@ -1,0 +1,8 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms exists_sphere_one_adj_of_mem_sphere_two
+#print axioms inNeighbors_not_mem_ball_two
+#print axioms inNeighbors_card_eq_four
+#print axioms partition_ball_two_inNeighbors

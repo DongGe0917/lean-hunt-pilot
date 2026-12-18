@@ -1,0 +1,9 @@
+import CaccettaHaggkvist.FiniteCases
+
+open Digraph
+
+#print axioms ch4_cycle_of_card_lt_17
+#print axioms outDegree_induced_ball_two_ge
+#print axioms false_of_sphere_three_le_two
+#print axioms exists_outNeighbor_in_sphere_one_of_card
+#print axioms cycle_le_five_of_card_le_eighteen
